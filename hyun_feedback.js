@@ -13,6 +13,7 @@
  * 버튼 모양: 화면 왼쪽 가장자리에 붙은 작은 노란 탭(말풍선 + '학생 의견').
  *   - 평소엔 접혀 있고, 마우스를 올리면 '학생 의견 보내기'로 펼쳐져요.
  *   - 게임을 켤 때 3초 동안 펼쳐졌다 접혀요. 게임에서 HyunFeedback.peek() 을 부르면 또 3초 펼쳐져요.
+ *   - 2026-12-01부터 게임을 켜면 기기마다 하루 한 번 '후기·의견이 큰 힘이 돼요' 안내 창이 떠요 (hello).
  *   - 의견 창에서 글을 쓰는 동안 키보드가 게임으로 넘어가지 않아요 (E·F·방향키 등).
  */
 (function () {
@@ -61,6 +62,10 @@
     ".hf-cnt{text-align:right;font-size:12px;color:#6b7180;margin:4px 2px 10px}" +
     ".hf-send{width:100%;min-height:52px;border:0;border-radius:14px;background:#14171f;color:#fff;font:800 17px inherit;font-family:inherit;cursor:pointer}" +
     ".hf-send:disabled{background:#d9dce3;color:#fff;cursor:default}" +
+    ".hf-hi{font-size:17px;line-height:1.6;text-align:center;margin:2px 4px 14px;color:#232836;word-break:keep-all}.hf-hi b{color:#d9480f}" +
+    ".hf-chips{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin:0 0 12px}.hf-chips span{background:#fff4d6;border:2px solid #ffd54f;border-radius:999px;padding:5px 11px;font-weight:800;font-size:14px;color:#5a3d00}" +
+    ".hf-where{font-size:13.5px;color:#6b7180;text-align:center;margin:0 0 14px;line-height:1.5;word-break:keep-all}" +
+    ".hf-two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.hf-two .hf-send{font-weight:900;font-size:17px}.hf-two .hf-send.sub{background:#ffd54f;color:#3b2a00}" +
     ".hf-note{font-size:12.5px;color:#6b7180;text-align:center;margin-top:10px;line-height:1.5}" +
     ".hf-msg{color:#e2483d;font-weight:700;font-size:14px;text-align:center;min-height:20px;margin-top:8px}" +
     ".hf-btn .hf-dot{position:absolute;top:-6px;right:-8px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:#e2483d;color:#fff;font:900 11px/20px 'Noto Sans KR',sans-serif;box-shadow:0 0 0 2px #fff;animation:hfPop 1.6s ease-in-out infinite}.hf-btn.r .hf-dot{right:auto;left:-8px}" +
@@ -247,6 +252,28 @@
     }).catch(function () { msg.textContent = "인터넷이 잠깐 끊겼어요. 다시 눌러 줘요"; send.disabled = false; });
   }
 
+  /* 12월 1일부터: 게임을 켜면 하루 한 번(기기마다) '여러분의 후기가 큰 힘이 돼요' 안내 */
+  var HELLO_FROM = "2026-12-01";
+  function kstDay() { var d = new Date(Date.now() + 9 * 3600000); return d.toISOString().slice(0, 10); }
+  function hello() {
+    var day = kstDay(); if (day < HELLO_FROM) return;
+    try { if (localStorage.getItem("hf-hello") === day) return; localStorage.setItem("hf-hello", day); } catch (e) { return; }
+    setTimeout(function () {
+      if (document.getElementById("hf-root")) return;
+      var side = opt.side === "right" ? "오른쪽" : "왼쪽";
+      var bg = shell({
+        h: "🌟 여러분의 한마디가 큰 힘이 돼요!",
+        body: '<p class="hf-hi">게임 재밌게 하고 있나요?<br>여러분이 남겨 준 <b>후기와 의견</b>은<br>게임을 만드는 선생님께 <b>정말 큰 힘</b>이 돼요.</p>' +
+          '<div class="hf-chips"><span>⭐ 별점 주기</span><span>❓ 궁금해요</span><span>🛠️ 바꿔 주세요</span></div>' +
+          '<p class="hf-where">게임을 하다가 화면 ' + side + '의 노란 <b>💬 학생 의견</b> 버튼을 누르면<br>언제든 보낼 수 있어요. 이름은 남지 않아요.</p>' +
+          '<div class="hf-two"><button class="hf-send sub" type="button" data-h="w">✏️ 의견 남기기</button><button class="hf-send" type="button" data-h="g">게임 시작! ▶</button></div>'
+      });
+      bg.querySelector('[data-h="g"]').onclick = function () { close(); peek(); };
+      bg.querySelector('[data-h="w"]').onclick = function () { pick(); };
+      setTimeout(function () { var g = bg.querySelector('[data-h="g"]'); if (g) g.focus(); }, 60);
+    }, 1200);
+  }
+
   window.HyunFeedback = {
     button: function (o) {
       opt = Object.assign(opt, o || {}); css();
@@ -259,6 +286,7 @@
       b.addEventListener("keydown", function (e) { e.stopPropagation(); });
       document.body.appendChild(b);
       peek();
+      if (!opt.dry) hello();
       if (!opt.dry && (mine()[opt.game] || []).length) { loadBoard().then(function () { badge(); lastN = myNew(); if (lastN) setTimeout(peek, 3500); }).catch(function () {}); watch(); }
     },
     peek: peek,
