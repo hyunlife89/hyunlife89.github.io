@@ -8,9 +8,9 @@
     try { if (sessionStorage.getItem('sd_dday_x') === '1') return; } catch (e) {}
     var day = 86400000, kst = function (t) { return Math.floor((t + 9 * 3600000) / day); };
     var left = kst(OPEN) - kst(now), big, small;
-    if (left > 0) { big = 'D-' + left; small = '상인전 시즌 0 「첫 장날」 오픈까지'; }
-    else if (left === 0) { big = 'D-DAY'; small = '상인전 시즌 0 「첫 장날」 오늘 오픈!'; }
-    else { big = 'OPEN'; small = '상인전 시즌 0 「첫 장날」 · 🔥성장 3배'; }
+    if (left > 0) { big = 'D-' + left; small = '시즌 0 「첫 장날」 오픈까지 · 12월 31일 종료'; }
+    else if (left === 0) { big = 'D-DAY'; small = '시즌 0 「첫 장날」 오늘 오픈! · 12월 31일 종료'; }
+    else { big = 'OPEN'; small = '시즌 0 「첫 장날」 · 12월 31일 종료 · 🔥성장 3배'; }
     var css = document.createElement('style');
     css.textContent =
       '#sdDday{position:fixed;left:14px;bottom:14px;z-index:9000;display:flex;align-items:center;gap:10px;padding:8px 30px 8px 10px;border-radius:14px;' +
