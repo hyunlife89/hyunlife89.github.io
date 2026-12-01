@@ -6,11 +6,13 @@
 <script>
 /* 현게임 기록 잇기: 이 주소의 초등섬 기록을 원래 주소로 돌려보내요. © 현게임 */
 (function(){
-  var DOMAINS=['hyungame.com','hyungame.duckdns.org','hyunstock.duckdns.org'];
+  var DOMAINS=['hyungame'+'.'+'com','hyungame'+'.'+'duckdns'+'.'+'org','hyunstock'+'.'+'duckdns'+'.'+'org'];/* 서버가 주소 글자를 바꿔 끼우지 않게 나눠 적음 */
   var q=new URLSearchParams(location.search),back=q.get('back')||'';
   var ok=/^https:\/\/(www\.)?(hyungame\.com|hyungame\.duckdns\.org|hyunstock\.duckdns\.org)\//.test(back);
   if(!ok){location.replace('/arcade/');return}
   var tried=(q.get('tried')||'').split(',').filter(Boolean);tried.push(location.hostname.replace(/^www\./,''));
+  /* 2026-12-01 안전장치: 주소가 서로 돌려보내며 맴돌면(4번 넘게) 그만두고 게임으로 돌아가요 */
+  if(tried.length>4){location.replace(back+'#hgsync=none');return}
   var data={},n=0;
   try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(/^scienceIsland/.test(k)){data[k]=localStorage.getItem(k);n++}}}catch(e){}
   var main=data['scienceIsland'+'.v1'];
