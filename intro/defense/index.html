@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ko"><head><!--HGNEWPAGE--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>방어작전 소개</title>
+<meta name="description" content="현게임 게임 14개 소개 — 버튼 한 번으로 복사해 학교 홈페이지·인디스쿨·블로그에 그대로 붙여넣기">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+/* Layout: sticky copy toolbar on top, the paste-ready article below on a white sheet */
+:root{--bg:#eef1f6;--sheet:#fff;--ink:#1b2130;--muted:#5a6375;--line:#d9dde5;--blue:#2f6bff;--yel:#ffd23f;--ok:#14915a}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",system-ui,sans-serif;padding-top:env(safe-area-inset-top,0px)}
+.bar{position:sticky;top:0;z-index:10;background:#151a26;color:#fff;padding:12px max(16px,env(safe-area-inset-left,0px)) 12px max(16px,env(safe-area-inset-right,0px));box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.bar .in{max-width:860px;margin:0 auto;display:grid;gap:10px}
+.bar .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.bar h1{margin:0 auto 0 0;font-size:17px;font-weight:900}
+.big{font:inherit;font-weight:900;font-size:15px;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.big.main{background:var(--yel);color:#14171f}.big.sub{background:#2a3247;color:#fff;border:1.5px solid #4a5677}
+.big:hover{filter:brightness(1.06)}.big:focus-visible,.one:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.games{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:thin}
+.games span{flex:none;font-size:12.5px;color:#aab3c8;align-self:center;margin-right:2px}
+.one{flex:none;font:inherit;font-size:13px;font-weight:700;border:1.5px solid #4a5677;background:transparent;color:#e7ebf5;border-radius:999px;padding:5px 11px;cursor:pointer;white-space:nowrap}
+.one:hover{background:#2a3247}a.one{text-decoration:none;display:inline-block}a.one.on{background:#ffd23f;color:#14171f;border-color:#ffd23f}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(20px);opacity:0;background:var(--ok);color:#fff;font-weight:800;padding:12px 18px;border-radius:12px;transition:.25s;z-index:20;max-width:calc(100% - 32px);text-align:center}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.wrap{padding:22px max(16px,env(safe-area-inset-left,0px)) 60px max(16px,env(safe-area-inset-right,0px))}
+.tip{max-width:860px;margin:0 auto 16px;background:#fff8e1;border:1.5px solid #f2d27a;border-radius:12px;padding:12px 16px;font-size:14.5px;line-height:1.7}
+.tip b{font-weight:900}
+.sheet{max-width:860px;margin:0 auto;background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:32px clamp(16px,4vw,44px);box-shadow:0 6px 24px rgba(20,30,60,.06)}
+.sheet section{scroll-margin-top:150px}
+.sheet table{display:block;overflow-x:auto}
+@media (max-width:560px){.bar h1{width:100%}.big{font-size:14px;padding:9px 12px}}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+</style></head>
+<body>
+<div class="bar"><div class="in">
+  <div class="row"><h1>방어작전 소개</h1>
+    <button class="big main" type="button" id="cpAll">📋 이 소개 복사</button>
+    <button class="big sub" type="button" id="cpHtml">&lt;/&gt; HTML 코드 복사</button></div>
+  <div class="games"><span>다른 게임:</span><a class="one" href="../island/">모여봐요 초등섬</a><a class="one" href="../snow/">눈싸움 대작전</a><a class="one" href="../story/">이어쓰기 교실</a><a class="one" href="../draw/">이어그리기 교실</a><a class="one" href="../relay/">이어달리기</a><a class="one" href="../marble/">마블</a><a class="one" href="../alkkagi/">알까기 명인전</a><a class="one" href="../fortress/">포트리스</a><a class="one" href="../xtank/">엑스탱크 스쿨</a><a class="one" href="../escape/">밤의 교실 탈출</a><a class="one" href="../fridge/">내 냉장고를 부탁해</a><a class="one" href="../delivery/">창업의 민족</a><a class="one" href="../pilsa/">명심 필사실</a><a class="one" href="../rps/">별 지키기 가위바위보</a><a class="one" href="../noraebang/">노래방</a><a class="one" href="../scidraw/">그림 릴레이</a><a class="one" href="../sus/">지금 우리 학교는</a><a class="one" href="../sangdan/">상인전</a></div>
+</div></div>
+<div class="wrap">
+  <div class="tip"><b>쓰는 법</b> · [📋 이 소개 복사]를 누른 뒤, 붙여 넣을 게시판 글쓰기 창에서 <b>Ctrl+V</b> 하면 제목·목록·사진이 그대로 들어가요. 사진은 현게임 서버에 올라가 있는 주소로 연결돼서 따로 올리지 않아도 돼요.<br>
+  게시판에 'HTML 편집(소스 보기)'이 있다면 [&lt;/&gt; HTML 코드 복사]가 더 정확해요. 플레이 영상은 붙여 넣으면 <b>움직이는 그림(GIF)</b>으로 들어가서 어느 게시판에서도 보여요. 그림을 누르면 전체 영상이 열려요. HTML 코드 복사는 영상 플레이어 그대로 들어가요.</div>
+  <article class="sheet" id="sheet">
+<section data-game="defense" id="g-defense">
+<h2 style="margin:44px 0 6px;font-size:24px;font-weight:800;color:#1b2130;border-bottom:3px solid #2f6bff;padding-bottom:6px">방어작전</h2>
+<p style="margin:0 0 10px;font-size:14px;font-weight:700;color:#2f6bff">협동 · 혼자 · 3~6학년</p>
+<p style="margin:10px 0 14px;padding:10px 14px;background:#fff7d6;border-left:5px solid #ffd23f;border-radius:6px;font-size:15.5px;line-height:1.7;color:#1b2130">🎮 이 게임은 <b>현게임</b>의 게임 중 하나예요. <a style="color:#2f6bff;text-decoration:underline;font-weight:700" href="https://hyungame.duckdns.org/arcade/">현게임 홈</a>에 가시면 다른 게임과 QR·설명서·인기 순위를 한 곳에서 볼 수 있어요.</p>
+<p style="margin:10px 0 12px;font-size:17.5px;line-height:1.75;font-weight:700;color:#1b2130">바다에서 올라오는 괴물을 탱크로 막는 3D 해안 방어 게임이에요.</p>
+<p style="margin:8px 0;font-size:16px;line-height:1.8;color:#1b2130">문제를 맞히면 포탑이 강해지고, 바다를 하나씩 깨면 다음 바다가 열려요. 보스마다 특수 기술이 있어서 협동할 때는 함께 집중 사격해야 막을 수 있는 공격도 있어요.</p>
+<p style="margin:8px 0;font-size:16px;line-height:1.8;color:#1b2130">혼자 해도 되고, 친구 2~4명이 방 코드로 모여 함께 지켜도 돼요.</p>
+<p style="margin:8px 0;font-size:16px;line-height:1.8;color:#1b2130"><a style="display:inline-block;margin:6px 0 4px;padding:8px 14px;background:#2f6bff;color:#fff;border-radius:8px;font-weight:700;font-size:15px;text-decoration:none" href="https://hyungame.duckdns.org/arcade/?g=defense">▶ 현게임에서 열기</a> &nbsp;<a style="display:inline-block;margin:6px 0 4px;padding:8px 14px;background:#ffd23f;color:#14171f;border-radius:8px;font-weight:700;font-size:15px;text-decoration:none" href="https://hyungame.duckdns.org/arcade/">🎮 현게임 전체 게임 보기</a></p>
+
+<h3 style="margin:26px 0 8px;font-size:20px;font-weight:900;color:#1b2130">한눈에 보기</h3><ul style="margin:8px 0;padding-left:22px"><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>인원:</b> 혼자 또는 2~4명 협동</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>기기:</b> 크롬북·컴퓨터 (마우스가 편해요)</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>문제:</b> 국어·수학·사회·과학·영어 3~6학년 1·2학기, 우리 반 문제</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>주소:</b> <a style="color:#2f6bff;text-decoration:underline" href="https://hyungame.duckdns.org/defense/">hyungame.duckdns.org/defense/</a></li></ul>
+<h3 style="margin:26px 0 8px;font-size:20px;font-weight:900;color:#1b2130">수업에서 이렇게 해요</h3><ol style="margin:8px 0;padding-left:22px"><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130">첫 화면에서 ① 학년 → ② 학기 → ③ 과목을 차례로 누르면 단원이 나와요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130">혼자 하기는 바로 출격! 바다를 깰수록 별과 다음 지역이 열려요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130">협동은 한 명이 <b>방을 만들면</b> 방 코드가 나와요. 친구들은 그 코드로 들어와요. 협동에서는 방장이 문제 범위를 골라요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130">문제를 맞히고 모은 것으로 탱크·무기·포탑을 강하게 만들어요.</li></ol>
+<h3 style="margin:26px 0 8px;font-size:20px;font-weight:900;color:#1b2130">선생님이 고를 수 있는 것</h3><ul style="margin:8px 0;padding-left:22px"><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130">설정을 <b>선생님 비밀번호(9999)</b>로 잠그면 학생은 선생님이 정한 난이도·단원으로만 해요</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130">우리 반 문제: 현게임 [선생님]에서 시트를 연결하면 '우리 반' 탭이 생겨요</li></ul>
+<div style="margin:14px 0;padding:12px 16px;background:#f3f6ff;border-left:5px solid #2f6bff;border-radius:6px;font-size:15.5px;line-height:1.75;color:#1b2130"><b>써 보니 이런 팁이 있어요</b><ul style="margin:8px 0;padding-left:22px"><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130">협동은 <b>방장 기기</b>가 게임을 계산해요. 방장은 성능 좋은 기기로 정해 주세요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130">처음 쓰는 반은 혼자 하기로 조작(마우스 조준·클릭 발사·오른쪽 버튼 줌)을 익힌 뒤 협동으로 넘어가면 좋아요.</li></ul></div>
+<h3 style="margin:26px 0 8px;font-size:20px;font-weight:900;color:#1b2130">대표 그림</h3><p style="margin:0"><img style="display:block;width:100%;max-width:760px;height:auto;border:1px solid #d9dde5;border-radius:8px;margin:0 0 6px" src="https://hyungame.duckdns.org/arcade/thumbs/tank.jpg" alt="방어작전 대표 그림" loading="lazy"></p>
+<div style="margin:26px 0 6px;padding:14px 18px;background:#fff8e1;border:2px solid #f2b705;border-radius:10px;font-size:16px;line-height:1.75;color:#1b2130"><b>🎮 더 많은 게임은 현게임에서 즐겨 보세요!</b><br>모여봐요 초등섬, 마블, 엑스탱크 스쿨처럼 수업에 바로 쓰는 무료 게임이 더 모여 있어요. 교실 컴퓨터에서 <a style="color:#2f6bff;text-decoration:underline" href="https://hyungame.duckdns.org/arcade/"><b>hyungame.duckdns.org/arcade</b></a> 를 열면 학년·종류별로 골라 쓰실 수 있어요.</div></section>
+<p style="margin:40px 0 0;font-size:13px;color:#4a5263">© 2026 현게임 · 교실 내 비영리 사용 외 복제·수정·재배포·상업적 이용 금지</p>
+  </article>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const $=id=>document.getElementById(id);
+function toast(m){const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove("on"),2600)}
+function pack(nodes,mode){const box=document.createElement("div");nodes.forEach(n=>{const c=n.cloneNode(true);
+  c.querySelectorAll(".v-live").forEach(v=>{const t=c.querySelector("template.v-copy");if(mode!=="html"&&t){v.replaceWith(t.content.cloneNode(true))}else{v.replaceWith(...v.childNodes)}});c.querySelectorAll("template").forEach(t=>t.remove());
+  c.querySelectorAll('a[href^="#"]').forEach(a=>a.replaceWith(document.createTextNode(a.textContent)));
+  c.removeAttribute("id");c.removeAttribute("data-game");box.appendChild(c)});return box}
+function nodesFor(key){return key==="all"?[...$("sheet").children]:[document.querySelector(`[data-game="${key}"]`)]}
+async function copyRich(key,label){const box=pack(nodesFor(key));const htmlStr=box.innerHTML,text=box.innerText||box.textContent;
+  try{if(!window.ClipboardItem)throw 0;await navigator.clipboard.write([new ClipboardItem({"text/html":new Blob([htmlStr],{type:"text/html"}),"text/plain":new Blob([text],{type:"text/plain"})})]);toast(label+" 복사했어요. 글쓰기 창에서 Ctrl+V 하세요")}
+  catch(e){box.style.cssText="position:fixed;left:-9999px;top:0";document.body.appendChild(box);const r=document.createRange();r.selectNodeContents(box);const s=getSelection();s.removeAllRanges();s.addRange(r);
+    let ok=false;try{ok=document.execCommand("copy")}catch(_){}s.removeAllRanges();box.remove();toast(ok?label+" 복사했어요. 글쓰기 창에서 Ctrl+V 하세요":"복사가 막혔어요. 내용을 드래그해서 직접 복사해 주세요")}}
+$("cpAll").onclick=()=>copyRich("all","소개를");
+$("cpHtml").onclick=async()=>{const code=pack(nodesFor("all"),"html").innerHTML;try{await navigator.clipboard.writeText(code);toast("HTML 코드를 복사했어요. 게시판의 HTML 편집 창에 붙여 넣으세요")}
+  catch(e){const ta=document.createElement("textarea");ta.value=code;ta.style.cssText="position:fixed;left:-9999px";document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand("copy")}catch(_){}ta.remove();toast(ok?"HTML 코드를 복사했어요":"복사가 막혔어요")}};
+
+</script>
+<script>/*HGMSG*/addEventListener("message",function(e){if(e.origin!=="https://indischool.com"||!e.data||e.data.hgReq!=="pack")return;try{e.source.postMessage({hgPack:pack(nodesFor("all")).innerHTML,title:document.title},e.origin)}catch(_){}})</script><script src="/arcade/intro/side.js?v=1"></script>
+</body></html>
