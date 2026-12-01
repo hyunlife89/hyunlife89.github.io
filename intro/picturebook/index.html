@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>우리 반 그림책 공방 소개</title>
+<meta name="description" content="현게임 게임 14개 소개 — 버튼 한 번으로 복사해 학교 홈페이지·인디스쿨·블로그에 그대로 붙여넣기">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+/* Layout: sticky copy toolbar on top, the paste-ready article below on a white sheet */
+:root{--bg:#eef1f6;--sheet:#fff;--ink:#1b2130;--muted:#5a6375;--line:#d9dde5;--blue:#2f6bff;--yel:#ffd23f;--ok:#14915a}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",system-ui,sans-serif;padding-top:env(safe-area-inset-top,0px)}
+.bar{position:sticky;top:0;z-index:10;background:#151a26;color:#fff;padding:12px max(16px,env(safe-area-inset-left,0px)) 12px max(16px,env(safe-area-inset-right,0px));box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.bar .in{max-width:860px;margin:0 auto;display:grid;gap:10px}
+.bar .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.bar h1{margin:0 auto 0 0;font-size:17px;font-weight:900}
+.big{font:inherit;font-weight:900;font-size:15px;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.big.main{background:var(--yel);color:#14171f}.big.sub{background:#2a3247;color:#fff;border:1.5px solid #4a5677}
+.big:hover{filter:brightness(1.06)}.big:focus-visible,.one:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.games{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:thin}
+.games span{flex:none;font-size:12.5px;color:#aab3c8;align-self:center;margin-right:2px}
+.one{flex:none;font:inherit;font-size:13px;font-weight:700;border:1.5px solid #4a5677;background:transparent;color:#e7ebf5;border-radius:999px;padding:5px 11px;cursor:pointer;white-space:nowrap}
+.one:hover{background:#2a3247}a.one{text-decoration:none;display:inline-block}a.one.on{background:#ffd23f;color:#14171f;border-color:#ffd23f}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(20px);opacity:0;background:var(--ok);color:#fff;font-weight:800;padding:12px 18px;border-radius:12px;transition:.25s;z-index:20;max-width:calc(100% - 32px);text-align:center}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.wrap{padding:22px max(16px,env(safe-area-inset-left,0px)) 60px max(16px,env(safe-area-inset-right,0px))}
+.tip{max-width:860px;margin:0 auto 16px;background:#fff8e1;border:1.5px solid #f2d27a;border-radius:12px;padding:12px 16px;font-size:14.5px;line-height:1.7}
+.tip b{font-weight:900}
+.sheet{max-width:860px;margin:0 auto;background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:32px clamp(16px,4vw,44px);box-shadow:0 6px 24px rgba(20,30,60,.06)}
+.sheet section{scroll-margin-top:150px}
+.sheet table{display:block;overflow-x:auto}
+@media (max-width:560px){.bar h1{width:100%}.big{font-size:14px;padding:9px 12px}}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+</style></head>
+<body>
+<div class="bar"><div class="in">
+  <div class="row"><h1>우리 반 그림책 공방 소개</h1>
+    <button class="big main" type="button" id="cpAll">📋 이 소개 복사</button>
+    <button class="big sub" type="button" id="cpHtml">&lt;/&gt; HTML 코드 복사</button></div>
+  <div class="games"><span>다른 게임:</span><a class="one" href="../island/">모여봐요 초등섬</a><a class="one" href="../story/">이어쓰기 교실</a><a class="one" href="../draw/">이어그리기 교실</a><a class="one" href="../relay/">이어달리기</a><a class="one" href="../marble/">마블</a><a class="one" href="../alkkagi/">알까기 명인전</a><a class="one" href="../fortress/">포트리스</a><a class="one" href="../xtank/">엑스탱크 스쿨</a><a class="one" href="../escape/">밤의 교실 탈출</a><a class="one" href="../fridge/">내 냉장고를 부탁해</a><a class="one" href="../pilsa/">명심 필사실</a><a class="one" href="../rps/">별 지키기 가위바위보</a><a class="one" href="../noraebang/">노래방</a><a class="one" href="../scidraw/">그림 릴레이</a><a class="one" href="../sus/">지금 우리 학교는</a><a class="one on" href="../picturebook/">우리 반 그림책 공방</a><a class="one" href="../bung/">붕어빵 타이쿤</a><a class="one" href="../closet/">내 옷장을 부탁해</a><a class="one" href="../defense/">방어작전</a><a class="one" href="../delivery/">창업의 민족</a><a class="one" href="../folk3/">과학섬 전통놀이 3종</a><a class="one" href="../malttuk/">말뚝박기</a><a class="one" href="../mugunghwa/">무궁화꽃이 피었습니다</a><a class="one" href="../robot/">로봇 대결 아레나</a><a class="one" href="../sand/">샌드위치 타이쿤</a><a class="one" href="../sangdan/">상인전</a><a class="one" href="../santa/">산타의 세계 배달 대작전</a><a class="one" href="../seat/">랜덤 뽑기</a><a class="one" href="../snow/">눈싸움 대작전</a><a class="one" href="../sportsday/">운동회</a><a class="one" href="../yut/">윷놀이</a></div>
+</div></div>
+<div class="wrap">
+  <div class="tip"><b>쓰는 법</b> · [📋 이 소개 복사]를 누른 뒤, 붙여 넣을 게시판 글쓰기 창에서 <b>Ctrl+V</b> 하면 제목·목록·사진이 그대로 들어가요. 사진은 현게임 서버에 올라가 있는 주소로 연결돼서 따로 올리지 않아도 돼요.<br>
+  게시판에 'HTML 편집(소스 보기)'이 있다면 [&lt;/&gt; HTML 코드 복사]가 더 정확해요. 플레이 영상은 붙여 넣으면 <b>움직이는 그림(GIF)</b>으로 들어가서 어느 게시판에서도 보여요. 그림을 누르면 전체 영상이 열려요. HTML 코드 복사는 영상 플레이어 그대로 들어가요.</div>
+  <article class="sheet" id="sheet">
+<section data-game="picturebook" id="g-picturebook">
+<h2 style="margin:44px 0 6px;font-size:24px;font-weight:800;color:#1b2130;border-bottom:3px solid #2f6bff;padding-bottom:6px">우리 반 그림책 공방</h2>
+<p style="margin:0 0 10px;font-size:14px;font-weight:700;color:#2f6bff">수업 도구 · 3~6학년 · 국어·미술 학급 프로젝트 (4~6주)</p><p style="margin:10px 0 14px;padding:10px 14px;background:#fff7d6;border-left:5px solid #ffd23f;border-radius:6px;font-size:15.5px;line-height:1.7;color:#1b2130">🎮 이 게임은 <b>현게임</b>의 게임 중 하나예요. <a style="color:#2f6bff;text-decoration:underline;font-weight:700" href="https://hyungame.duckdns.org/arcade/">현게임 홈</a>에 가시면 다른 게임과 QR·설명서·인기 순위를 한 곳에서 볼 수 있어요.</p>
+<p style="margin:10px 0 12px;font-size:17.5px;line-height:1.75;font-weight:700;color:#1b2130">몇 주 동안 반 친구들과 함께 아이디어를 모으고, 글을 쓰고, 그림을 그려서 <b>진짜 그림책</b>을 출판하는 학급 프로젝트 앱이에요.</p>
+<p style="margin:8px 0;font-size:16px;line-height:1.8;color:#1b2130">반 전체가 한 권을 만드는 <b>출판사 모드</b>와 모둠마다 한 권씩 만드는 <b>모둠 모드</b>가 있어요. 아이디어 모으기부터 인물 설정, 캐릭터 디자인(오디션), 역할 정하기, 이야기 뼈대, 장면 글쓰기, 고쳐 쓰기, 콘티, 그림 그리기, 표지와 작가 소개, 편집, 출판 기념회, 실물 책 인쇄, 학부모 응원까지 <b>15단계</b>로 이어져요. 선생님이 단계를 열면 학생 화면이 그 단계로 바뀌고, 모든 작업은 서버에 저장돼서 몇 주 뒤에도 그대로 이어서 할 수 있어요.</p>
+<p style="margin:8px 0;font-size:16px;line-height:1.8;color:#1b2130">여러 아이가 나눠 그려도 한 책처럼 보이게 만드는 장치가 들어 있어요. 투표로 뽑힌 주인공 그림이 <b>설정판</b>이 되고, 거기서 뽑은 <b>책 팔레트</b>의 색만 쓸 수 있어요. 그림은 배경 → 선 그림 → 채색 레이어로 나눠 그리고, 채색은 🪣 채우기로 선 안을 콕 누르면 선 밖으로 나가지 않게 칠해져요. 출판할 때는 모든 쪽에 같은 종이 질감과 색감이 자동으로 입혀져요.</p>
+<p style="margin:8px 0;font-size:16px;line-height:1.8;color:#1b2130"><a style="display:inline-block;margin:6px 0 4px;padding:8px 14px;background:#2f6bff;color:#fff;border-radius:8px;font-weight:700;font-size:15px;text-decoration:none" href="https://hyungame.duckdns.org/arcade/?g=picturebook">▶ 현게임에서 열기</a> &nbsp;<a style="display:inline-block;margin:6px 0 4px;padding:8px 14px;background:#ffd23f;color:#14171f;border-radius:8px;font-weight:700;font-size:15px;text-decoration:none" href="https://hyungame.duckdns.org/arcade/">🎮 현게임 전체 게임 보기</a></p>
+<!--HGUPD--><div style="margin:30px 0 12px;padding:18px 20px;background:linear-gradient(135deg,#ff9f1c,#ffbf47);border-radius:14px;color:#1b2130"><p style="margin:0;font-size:24px;line-height:1.45;font-weight:900;color:#1b2130">🆕 11월 말 업데이트 — 이렇게 좋아졌어요</p><p style="margin:8px 0 0;font-size:16.5px;line-height:1.7;font-weight:700;color:#1b2130">최근 선생님들 의견을 받아 바뀐 점이에요.</p></div><div style="margin:0 0 16px;padding:6px 16px;background:#fffaf0;border:2px solid #ffbf47;border-radius:12px"><ul style="margin:8px 0;padding-left:22px"><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>우리 반 섬에 보내기:</b> 완성한 반 작품을 학생 각자의 초등섬 우체통으로 보내요. 아이들이 내 섬과 학교 「우리 반 전시실」에 걸어 둘 수 있어요.</li></ul></div><!--/HGUPD--><h3 style="margin:22px 0 8px;font-size:18px;font-weight:800;color:#1b2130">플레이 영상</h3><div class="v-live"><p style="margin:0 0 6px"><video controls playsinline preload="metadata" poster="https://hyungame.duckdns.org/arcade/intro/img/picturebook_1.jpg" style="display:block;width:100%;max-width:760px;border-radius:8px;border:1px solid #d9dde5;background:#000" src="https://hyungame.duckdns.org/arcade/intro/video/picturebook.mp4"></video></p></div><template class="v-copy"><p style="margin:0 0 6px"><a href="https://hyungame.duckdns.org/arcade/intro/video/picturebook.mp4"><img src="https://hyungame.duckdns.org/arcade/intro/gif/picturebook.gif" alt="우리 반 그림책 공방 플레이 장면" style="display:block;width:100%;max-width:760px;height:auto;border-radius:8px;border:1px solid #d9dde5"></a></p></template><p style="margin:16px 0 6px;font-size:15.5px;line-height:1.6;color:#1b2130">▶ <a style="color:#2f6bff;text-decoration:underline" href="https://hyungame.duckdns.org/arcade/intro/video/picturebook.mp4">눌러서 전체 플레이 영상 보기</a></p>
+<h3 style="margin:22px 0 8px;font-size:18px;font-weight:800;color:#1b2130">한눈에 보기</h3>
+<ul style="margin:8px 0;padding-left:22px"><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>인원:</b> 반 전체 한 권(출판사 모드) 또는 모둠마다 한 권(모둠 모드, 4~5명)</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>기기:</b> 선생님 컴퓨터 + TV·전자칠판, 학생은 크롬북·웨일북·태블릿 (펜이 있으면 더 좋아요)</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>기간:</b> 한 단계를 1~2차시로 잡으면 4~6주 프로젝트</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>결과물:</b> 학교 프린터용·인쇄소용 PDF, 캔바용 파일, 오디오북, 학부모 공유 페이지</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>주소:</b> <a style="color:#2f6bff;text-decoration:underline" href="https://hyungame.duckdns.org/picturebook/">hyungame.duckdns.org/picturebook/</a></li></ul>
+<h3 style="margin:22px 0 8px;font-size:18px;font-weight:800;color:#1b2130">수업에서 이렇게 해요</h3>
+<ol style="margin:8px 0;padding-left:22px"><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130">선생님 화면에서 비밀번호 <b>9999</b> → 모드와 쪽수를 고르면 방 번호가 생겨요. 학생은 방 번호 + 번호 + 이름으로 들어와요. 오른쪽 위 <b>🔑 열쇠</b>를 적어 두면 다른 컴퓨터에서도 이어서 열 수 있어요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>💡 아이디어 · 🧒 인물 · 🎨 캐릭터 · 🦴 뼈대 · 📕 제목</b>은 ① 내기 → ② 투표 → ③ 결과 확정 순서로 진행해요. <b>📺 TV 화면</b>에 카드와 하트가 실시간으로 올라가요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>역할 정하기:</b> 학생이 1~3지망을 내면 지망대로 자동 배정돼요. 그림 작가 · 배경 작가 · 채색팀 · 글 작가 · 편집팀 · 표지 디자인팀. 투표 위쪽에 뽑힌 친구가 그림 작가 후보가 돼요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>글쓰기 → 고쳐 쓰기 → 콘티 → 그림:</b> 쪽이 자동으로 배정되고, 앞뒤 쪽 글을 보며 이어서 써요. 친구 글에 👍✨❓✏️ 스티커를 붙이고, 선생님이 승인한 글로 그림을 그려요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>출판:</b> 편집팀 검토 → 선생님 ✅ 출판 승인 → 출판 기념회(녹음·낭독회·서점) → 인쇄 → 가정통신문 QR</li></ol>
+<p style="margin:10px 0"><img src="https://hyungame.duckdns.org/arcade/intro/img/picturebook_2.jpg" alt="정해진 팔레트로 채우기 도구로 칠하는 채색 화면" style="display:block;width:100%;max-width:760px;height:auto;border-radius:8px;border:1px solid #d9dde5"></p>
+<h3 style="margin:22px 0 8px;font-size:18px;font-weight:800;color:#1b2130">아이들이 좋아하는 포인트</h3>
+<ul style="margin:8px 0;padding-left:22px"><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>캐릭터 오디션:</b> 모두 주인공을 그려서 투표! 뽑힌 그림이 우리 책의 설정판이 돼요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>모두에게 역할:</b> 그림을 잘 못 그려도 글 작가·편집팀·표지 디자인팀·성우로 당당히 참여해요. 책 마지막 쪽 판권에 역할별로 이름이 들어가요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>출판 기념회:</b> 내 쪽을 직접 녹음해서 오디오북을 만들고, TV로 다 같이 넘겨 보는 낭독회를 해요. 모둠 모드는 서로의 책을 읽는 🏪 서점과 🏆 올해의 책 시상식까지.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>응원 편지함:</b> 집에서 QR로 책을 본 가족이 남긴 응원이 선생님 확인을 거쳐 💌 편지로 도착해요.</li></ul>
+<p style="margin:10px 0"><img src="https://hyungame.duckdns.org/arcade/intro/img/picturebook_3.jpg" alt="TV로 함께 넘겨 보는 낭독회" style="display:block;width:100%;max-width:760px;height:auto;border-radius:8px;border:1px solid #d9dde5"></p>
+<h3 style="margin:22px 0 8px;font-size:18px;font-weight:800;color:#1b2130">선생님 화면에서</h3>
+<ul style="margin:8px 0;padding-left:22px"><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>⏸️ 잠깐 멈춤</b> · <b>📺 TV 화면</b>(방 번호 · 투표 카드 · 진행판 · 낭독회 · 시상식) · 학생 <b>🙋 도움 요청</b> 알림</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130">쪽마다 글·선 그림·배경·채색·낭독 담당을 바꿀 수 있고, 막힌 그림은 선생님이 끝냄으로 바꿀 수 있어요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130">지난 단계는 언제든 다시 눌러 보고 고칠 수 있어요. 학생 작품은 1년 동안 서버에 남아요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130">학부모 공개 페이지는 마감일이 지나면 자동으로 닫히고, 이름은 성 없이만 나와요. 응원은 선생님이 승인한 것만 학생에게 보여요.</li></ul>
+<h3 style="margin:22px 0 8px;font-size:18px;font-weight:800;color:#1b2130">진짜 책으로 인쇄하기</h3>
+<ul style="margin:8px 0;padding-left:22px"><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>🏫 학교 프린터:</b> A4 가로 양면 인쇄 → '짧은 가장자리로 넘기기' → 왼쪽을 스테이플러나 제본기로 묶어요. 묶는 쪽 여백은 자동으로 들어가요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>🏭 인쇄소·포토북:</b> 재단 여백 3mm(303×216mm)가 들어간 표지·본문 PDF</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>🎨 캔바:</b> 쪽 번호·문장 CSV + 그림 파일 ZIP을 캔바 '대량 제작'에 넣어 원하는 디자인으로</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130">뒤표지에 QR을 넣으면 오디오북과 응원 페이지로 바로 연결돼요.</li></ul>
+<p style="margin:10px 0"><img src="https://hyungame.duckdns.org/arcade/intro/img/picturebook_4.jpg" alt="학교 프린터용으로 만든 그림책 PDF" style="display:block;width:100%;max-width:760px;height:auto;border-radius:8px;border:1px solid #d9dde5"></p>
+<p style="margin:16px 0 6px;font-size:15.5px;line-height:1.6;color:#1b2130">※ 이 앱과 디자인은 저작권 보호를 받아요. 학생 작품의 저작권은 학생에게 있어요.</p>
+</section>
+</article>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const $=id=>document.getElementById(id);
+function toast(m){const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove("on"),2600)}
+function pack(nodes,mode){const box=document.createElement("div");nodes.forEach(n=>{const c=n.cloneNode(true);
+  c.querySelectorAll(".v-live").forEach(v=>{const t=c.querySelector("template.v-copy");if(mode!=="html"&&t){v.replaceWith(t.content.cloneNode(true))}else{v.replaceWith(...v.childNodes)}});c.querySelectorAll("template").forEach(t=>t.remove());
+  c.querySelectorAll('a[href^="#"]').forEach(a=>a.replaceWith(document.createTextNode(a.textContent)));
+  c.removeAttribute("id");c.removeAttribute("data-game");box.appendChild(c)});return box}
+function nodesFor(key){return key==="all"?[...$("sheet").children]:[document.querySelector(`[data-game="${key}"]`)]}
+async function copyRich(key,label){const box=pack(nodesFor(key));const htmlStr=box.innerHTML,text=box.innerText||box.textContent;
+  try{if(!window.ClipboardItem)throw 0;await navigator.clipboard.write([new ClipboardItem({"text/html":new Blob([htmlStr],{type:"text/html"}),"text/plain":new Blob([text],{type:"text/plain"})})]);toast(label+" 복사했어요. 글쓰기 창에서 Ctrl+V 하세요")}
+  catch(e){box.style.cssText="position:fixed;left:-9999px;top:0";document.body.appendChild(box);const r=document.createRange();r.selectNodeContents(box);const s=getSelection();s.removeAllRanges();s.addRange(r);
+    let ok=false;try{ok=document.execCommand("copy")}catch(_){}s.removeAllRanges();box.remove();toast(ok?label+" 복사했어요. 글쓰기 창에서 Ctrl+V 하세요":"복사가 막혔어요. 내용을 드래그해서 직접 복사해 주세요")}}
+$("cpAll").onclick=()=>copyRich("all","소개를");
+$("cpHtml").onclick=async()=>{const code=pack(nodesFor("all"),"html").innerHTML;try{await navigator.clipboard.writeText(code);toast("HTML 코드를 복사했어요. 게시판의 HTML 편집 창에 붙여 넣으세요")}
+  catch(e){const ta=document.createElement("textarea");ta.value=code;ta.style.cssText="position:fixed;left:-9999px";document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand("copy")}catch(_){}ta.remove();toast(ok?"HTML 코드를 복사했어요":"복사가 막혔어요")}};
+
+</script>
+<script>/*HGMSG*/addEventListener("message",function(e){if(e.origin!=="https://indischool.com"||!e.data||e.data.hgReq!=="pack")return;try{e.source.postMessage({hgPack:pack(nodesFor("all")).innerHTML,title:document.title},e.origin)}catch(_){}})</script><script src="/arcade/intro/side.js?v=1"></script>
+</body></html>
