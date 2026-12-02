@@ -46,16 +46,24 @@ button{font:inherit;color:inherit}
 .hero h1{margin:0;font-size:26px;letter-spacing:-.03em;line-height:1.25}
 .hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(transparent 62%,color-mix(in srgb,var(--accent) 70%,transparent) 62%)}
 .hero p{margin:4px 0 0;color:var(--sub);font-size:14.5px}
-.hero{grid-template-columns:1fr minmax(380px,460px)}
-.cls-big{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:var(--r-lg);background:linear-gradient(135deg,var(--brand),#2f5f52);color:#fff;text-decoration:none;box-shadow:0 8px 22px rgba(37,71,62,.25);transition:transform .2s}
-.cls-big:hover{transform:translateY(-2px)}
-.cls-big .ci{display:grid;place-items:center;flex:none;width:56px;height:56px;border-radius:14px;background:rgba(255,255,255,.15);font-size:30px}
-.cls-big .ct{flex:1;min-width:0}.cls-big b{display:block;font-size:20px;letter-spacing:-.02em;line-height:1.25}
-.cls-big small{display:block;font-size:13px;opacity:.88;margin-top:2px}
-.cls-big .cg{flex:none;height:42px;padding:0 16px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:900;font-size:15px;display:inline-flex;align-items:center}
+.hero{grid-template-columns:1fr}
+.findgrid{display:grid;grid-template-columns:1fr 300px;gap:14px;align-items:stretch}
+.cls-big{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:10px;padding:18px 18px 16px;border-radius:var(--r-lg);background:radial-gradient(120% 90% at 100% 0%,#3f7a69 0%,var(--brand) 55%,#1b3630 100%);color:#fff;text-decoration:none;box-shadow:0 10px 28px rgba(37,71,62,.35),inset 0 0 0 2px color-mix(in srgb,var(--accent) 55%,transparent);transition:transform .2s,box-shadow .2s}
+.cls-big:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(37,71,62,.42),inset 0 0 0 2px var(--accent)}
+.cls-big::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.18),transparent);transform:skewX(-18deg);animation:shine 4.5s ease-in-out infinite}
+@keyframes shine{0%,70%{left:-60%}100%{left:130%}}
+.cls-big .rib{align-self:flex-start;font-size:12px;font-weight:900;padding:3px 10px;border-radius:999px;background:var(--accent);color:var(--accent-ink)}
+.cls-big .ch1{display:flex;align-items:center;gap:10px}
+.cls-big .ci{display:grid;place-items:center;flex:none;width:52px;height:52px;border-radius:14px;background:rgba(255,255,255,.14);font-size:28px}
+.cls-big b{font-size:21px;letter-spacing:-.03em;line-height:1.25}
+.cls-big ul{margin:0;padding:0;list-style:none;display:grid;gap:5px;font-size:14px}
+.cls-big li::before{content:"✔";color:var(--accent);font-weight:900;margin-right:7px}
+.cls-big .cg{margin-top:auto;display:flex;align-items:center;justify-content:center;height:48px;border-radius:12px;background:var(--accent);color:var(--accent-ink);font-weight:900;font-size:16.5px;box-shadow:0 4px 0 #b8964c}
+.cls-big:hover .cg{background:#f0d491}
+.cls-big small{font-size:12px;opacity:.8;text-align:center}
+@media (max-width:900px){.findgrid{grid-template-columns:1fr}.cls-big{order:-1}.cls-big ul{grid-template-columns:1fr}}
 @media (max-width:900px){.hero{grid-template-columns:1fr}}
-@media (max-width:640px){.hero h1{font-size:20px}.hero p{font-size:13px}.cls-big{padding:14px}.cls-big .ci{width:46px;height:46px;font-size:24px}.cls-big b{font-size:18px}.cls-big .cg{height:38px;padding:0 12px;font-size:14px}}
-@media (max-width:380px){.cls-big .cg{display:none}}
+@media (max-width:640px){.hero h1{font-size:20px}.hero p{font-size:13px}.cls-big b{font-size:19px}}
 @media (max-width:640px){.sh small{display:none}.sh h2{white-space:nowrap}}
 
 /* 내 바로가기 줄 */
@@ -70,7 +78,7 @@ button{font:inherit;color:inherit}
 /* 세 영역 */
 .worlds{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:14px;margin:10px 0 4px}
 .wd{position:relative;min-height:132px;border-radius:var(--r-lg);overflow:hidden;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:16px 18px;isolation:isolate}
-.wd img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .5s}
+.wd img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 78%;z-index:-2;transition:transform .5s}
 .wd:hover img{transform:scale(1.04)}
 .wd::after{content:"";position:absolute;inset:0;z-index:-1}
 .wd.cr{background:var(--classroom)}.wd.cr::after{background:linear-gradient(180deg,rgba(20,40,70,.05),rgba(20,40,70,.88))}
@@ -96,7 +104,7 @@ button{font:inherit;color:inherit}
 .sh h2{margin:0;font-size:19px;letter-spacing:-.02em}
 .sh small{color:var(--sub);font-size:13px}
 .sh .sp{flex:1}
-.filters{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:10px 12px;display:grid;gap:8px}
+.filters{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:12px 14px;display:grid;gap:10px;align-content:center}
 .fr{display:flex;gap:6px;align-items:center;overflow-x:auto;scrollbar-width:none}
 .fr::-webkit-scrollbar{display:none}
 .fr b{flex:none;width:58px;font-size:12.5px;color:var(--sub)}
@@ -170,7 +178,7 @@ dialog h3{margin:0 0 6px}
 .da .nb{height:40px}
 .stu label{display:block;font-size:13px;font-weight:800;margin:10px 0 4px}
 .stu input{width:100%;height:44px;border-radius:10px;border:1.5px solid var(--line);padding:0 12px;font:inherit;background:var(--bg);color:var(--ink)}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.cls-big::after{display:none}}
 </style>
 </head>
 <body>
@@ -189,7 +197,7 @@ dialog h3{margin:0 0 6px}
 <main class="wrap">
   <section class="hero">
     <div><h1><em>배움이 모험이 되는 곳</em>, 현게임</h1><p>교사가 만들고, 학생이 경험하고, 함께 성장하는 초등 교과 학습 플랫폼</p></div>
-    <a class="cls-big" id="clsBig" href="/class/"><span class="ci" aria-hidden="true">🏫</span><span class="ct"><b id="clsT">우리 반 만들기 · 관리</b><small id="clsS">반 코드 하나로 학생 기록 · 우리 반 문제 · 게임방을 한곳에서</small></span><span class="cg" id="clsG">시작하기 →</span></a>
+    
   </section>
 
   <div class="quick" id="quick" aria-label="내 바로가기"></div>
@@ -211,7 +219,11 @@ dialog h3{margin:0 0 6px}
 
   <section class="sec" id="find">
     <div class="sh"><h2>수업에 맞는 게임 찾기</h2><small>여러 조건을 함께 고를 수 있어요</small><span class="sp"></span></div>
-    <div class="filters" id="filters"></div>
+    <div class="findgrid"><div class="filters" id="filters"></div>
+    <a class="cls-big" id="clsBig" href="/class/"><span class="rib">⭐ 선생님 필수</span>
+      <span class="ch1"><span class="ci" aria-hidden="true">🏫</span><b id="clsT">우리 반 만들기 · 관리</b></span>
+      <ul id="clsL"><li>반 코드 하나로 학생 기록 모으기</li><li>우리 반 문제로 모든 게임 하기</li><li>시간표 · 게임방을 한곳에서</li></ul>
+      <span class="cg" id="clsG">우리 반 시작하기 →</span><small id="clsS">이미 만든 반이 있으면 들어가서 관리해요</small></a></div>
   </section>
 
   <section class="sec" id="rankSec" hidden>
@@ -386,7 +398,7 @@ document.querySelectorAll("dialog").forEach(d=>d.addEventListener("click",e=>{if
 Promise.all([fetch("games.json",{cache:"no-cache"}).then(r=>r.json()),fetch("/arcade/api/config",{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([reg,cfg])=>{
   G=reg.games||[];if(cfg&&cfg.ok)SOON=new Set(cfg.soon||[]);
   const cr=G.filter(x=>x.brand==="classroom"&&x.thumb&&!isLocked(x));const pick=cr.find(x=>x.id==="xtank")||cr[0];if(pick)$("crImg").src=pick.thumb;
-  if(HC&&HC.code()){$("clsT").textContent=(HC.className()||"우리 반")+" 관리하기";$("clsS").textContent="학생 기록 · 우리 반 문제 · 시간표 · 게임방";$("clsG").textContent="열기 →"}
+  if(HC&&HC.code()){$("clsT").textContent=(HC.className()||"우리 반")+" 관리";$("clsS").textContent="이 기기는 우리 반에 연결되어 있어요";$("clsG").textContent="우리 반 열기 →"}
   $("islGo").href=link("/island/");$("sdGo").href=link("/sangdan/");
   const u=new URLSearchParams(location.search);if(u.get("q")){st.q=u.get("q");$("q").value=st.q}
   renderFilters();renderQuick();renderList();loadRank();
