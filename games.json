@@ -161,17 +161,21 @@
   },
   {
    "id": "trade",
-   "title": "무역항",
-   "legacy": [],
+   "title": "초등섬 무역항",
+   "legacy": [
+    "무역항"
+   ],
    "aliases": [
     "무역",
     "수출",
-    "수입"
+    "수입",
+    "무역항",
+    "경제 교류"
    ],
    "brand": "island",
-   "route": null,
-   "thumb": null,
-   "desc": "",
+   "route": "/trade/",
+   "thumb": "thumbs/trade.jpg?v=1796222059",
+   "desc": "6학년 사회 경제 교류! 모둠이 나라 하나가 되어 원자재를 수입하고 물건을 만들어 수출해요. 외교관·공장장·선장·재무관 역할 분담",
    "grades": [
     6
    ],
@@ -183,13 +187,14 @@
    "duration": "one",
    "durationText": "한 차시",
    "participation": [
-    "모둠"
+    "모둠",
+    "협동"
    ],
-   "participationText": "모둠 (모둠 = 나라)",
+   "participationText": "모둠 협동 (모둠 = 나라)",
    "goal": "개념 체험 · 협동 프로젝트",
    "launch": "방 만들기",
    "customQuestions": false,
-   "status": "development",
+   "status": "public",
    "sort": 50
   },
   {
