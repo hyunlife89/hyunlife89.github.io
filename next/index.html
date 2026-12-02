@@ -47,7 +47,15 @@ button{font:inherit;color:inherit}
 .hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(transparent 62%,color-mix(in srgb,var(--accent) 70%,transparent) 62%)}
 .hero p{margin:4px 0 0;color:var(--sub);font-size:14.5px}
 .hero{grid-template-columns:1fr}
-.findgrid{display:grid;grid-template-columns:1fr 300px;gap:14px;align-items:stretch}
+.findgrid{display:grid;grid-template-columns:1fr 300px;grid-template-rows:1fr auto;gap:10px 14px;align-items:stretch}
+.findgrid .filters{grid-row:1/3;align-content:center}
+.pwbox{display:grid;gap:4px;justify-items:center}
+.pwbox small{font-size:11.5px;color:var(--sub);text-align:center}
+.pw9{display:flex;align-items:center;gap:8px;width:100%;justify-content:center;height:46px;padding:0 12px;border-radius:12px;border:1.5px dashed color-mix(in srgb,var(--accent) 80%,var(--line));background:color-mix(in srgb,var(--accent) 16%,var(--surface));cursor:pointer;font-weight:800;font-size:14px;color:var(--ink)}
+.pw9 .v{font-size:20px;font-weight:900;letter-spacing:.18em;padding:0 6px;border-radius:6px;filter:blur(7px);user-select:none;transition:filter .25s;color:var(--brand)}
+.pw9 .k,.pw9 .h{white-space:nowrap}.pw9 .h{font-size:11.5px;color:var(--sub);font-weight:700}
+.pw9.on .v{filter:none;user-select:text}.pw9.on .h{display:none}
+.pw9.sm{height:34px;width:auto;align-self:flex-start;justify-content:flex-start;margin:2px 0;font-size:12.5px;padding:0 10px}.pw9.sm .v{font-size:15px}
 .cls-big{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:10px;padding:18px 18px 16px;border-radius:var(--r-lg);background:radial-gradient(120% 90% at 100% 0%,#3f7a69 0%,var(--brand) 55%,#1b3630 100%);color:#fff;text-decoration:none;box-shadow:0 10px 28px rgba(37,71,62,.35),inset 0 0 0 2px color-mix(in srgb,var(--accent) 55%,transparent);transition:transform .2s,box-shadow .2s}
 .cls-big:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(37,71,62,.42),inset 0 0 0 2px var(--accent)}
 .cls-big::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.18),transparent);transform:skewX(-18deg);animation:shine 4.5s ease-in-out infinite}
@@ -61,7 +69,7 @@ button{font:inherit;color:inherit}
 .cls-big .cg{margin-top:auto;display:flex;align-items:center;justify-content:center;height:48px;border-radius:12px;background:var(--accent);color:var(--accent-ink);font-weight:900;font-size:16.5px;box-shadow:0 4px 0 #b8964c}
 .cls-big:hover .cg{background:#f0d491}
 .cls-big small{font-size:12px;opacity:.8;text-align:center}
-@media (max-width:900px){.findgrid{grid-template-columns:1fr}.cls-big{order:-1}.cls-big ul{grid-template-columns:1fr}}
+@media (max-width:900px){.findgrid{grid-template-columns:1fr;grid-template-rows:none}.findgrid .filters{grid-row:auto}.cls-big{order:-2}.pwbox{order:-1}.cls-big ul{grid-template-columns:1fr}}
 @media (max-width:900px){.hero{grid-template-columns:1fr}}
 @media (max-width:640px){.hero h1{font-size:20px}.hero p{font-size:13px}.cls-big b{font-size:19px}}
 @media (max-width:640px){.sh small{display:none}.sh h2{white-space:nowrap}}
@@ -230,7 +238,8 @@ dialog h3{margin:0 0 6px}
     <a class="cls-big" id="clsBig" href="/class/"><span class="rib">⭐ 선생님 필수</span>
       <span class="ch1"><span class="ci" aria-hidden="true">🏫</span><b id="clsT">우리 반 만들기 · 관리</b></span>
       <ul id="clsL"><li>반 코드 하나로 학생 기록 모으기</li><li>우리 반 문제로 모든 게임 하기</li><li>시간표 · 게임방을 한곳에서</li></ul>
-      <span class="cg" id="clsG">우리 반 시작하기 →</span><small id="clsS">이미 만든 반이 있으면 들어가서 관리해요</small></a></div>
+      <span class="cg" id="clsG">우리 반 시작하기 →</span><small id="clsS">이미 만든 반이 있으면 들어가서 관리해요</small></a>
+    <div class="pwbox"><button class="pw9" type="button" aria-label="방 만들기 비밀번호 보기"><span class="k">🔑 방 만들기 비번</span><span class="v">9999</span><span class="h">눌러서 보기</span></button><small>학생이 보지 않을 때 눌러 주세요 · 5초 뒤 다시 가려져요</small></div></div>
   </section>
 
   <section class="sec" id="rankSec" hidden>
@@ -254,7 +263,7 @@ dialog h3{margin:0 0 6px}
     <div class="tc">
       <div class="tk"><h3>🏫 나의 교실</h3><a href="/class/">우리 반 관리 <small>반 코드·시간표·게임방</small></a><a href="/class/">전담 선생님: 여러 반 <small>반 전환</small></a><a href="/class/">함께하는 선생님</a></div>
       <div class="tk"><h3>📚 우리 반 문제</h3><a href="../#teacher">구글 시트 연결 · 엑셀 넣기</a><a href="/qwiki/">문제위키 <small>선생님이 함께 고치는 문제은행</small></a><a href="../teacher/question-template.xlsx">문제 양식 받기 (.xlsx)</a></div>
-      <div class="tk"><h3>🧭 수업 준비</h3><a href="#find">교과·학년으로 게임 찾기</a><a href="../guide/">선생님 설명서 · 수업 전 확인표</a><a href="../intro/">게임 소개 모음</a></div>
+      <div class="tk"><h3>🧭 수업 준비</h3><button class="pw9 sm" type="button" aria-label="방 만들기 비밀번호 보기"><span class="k">🔑 방 만들기 비번</span><span class="v">9999</span><span class="h">눌러서 보기</span></button><a href="#find">교과·학년으로 게임 찾기</a><a href="../guide/">선생님 설명서 · 수업 전 확인표</a><a href="../intro/">게임 소개 모음</a></div>
       <div class="tk"><h3>💬 도움 · 소통</h3><a href="/community/">💡 게임 요청</a><a href="/community/?write=help">🆘 문의 <small>반 비밀번호 분실 등 비밀 문의</small></a><a href="../">후기 · Q&amp;A <small>지금 홈의 게임 카드에서</small></a></div>
     </div>
   </section>
@@ -345,7 +354,7 @@ function card(x){
   const act=L?`<span class="go" aria-disabled="true">${isDev(x)?"개발 중":"공개 예정"}</span>`:`<a class="go" href="${esc(link(x.route))}" data-open="${esc(x.title)}">${esc(LAUNCH(x))}</a>`;
   return `<article class="cd${L?" locked":""}"><div class="th">${img}<div class="bd">${badges}</div><button class="fav" type="button" data-fav="${esc(x.title)}" aria-pressed="${fav}" aria-label="${esc(x.title)} 즐겨찾기">${fav?"★":"☆"}</button>${!L&&r&&r.now?`<span class="lv">● 지금 ${r.now}곳</span>`:""}</div>
     <div class="cb"><h3>${esc(x.title)}</h3><p class="d">${esc(x.desc)}</p><div class="mt">${meta}</div><div class="mt"><span>${esc(x.participationText)}</span></div>
-    <div class="ca">${act}${L?"":`<button class="ib" type="button" data-qr="${esc(x.id)}" title="학생 QR" aria-label="${esc(x.title)} 학생 QR">▦</button>`}<a class="ib" href="../?g=${esc(x.id)}" title="설명서 · 후기 · Q&A" aria-label="${esc(x.title)} 설명서와 후기">📖</a></div></div></article>`;
+    ${!L&&/방 만들기/.test(x.launch)?`<button class="pw9 sm" type="button" aria-label="방 만들기 비밀번호 보기"><span class="k">🔑 방 비번</span><span class="v">9999</span><span class="h">눌러서 보기</span></button>`:""}<div class="ca">${act}${L?"":`<button class="ib" type="button" data-qr="${esc(x.id)}" title="학생 QR" aria-label="${esc(x.title)} 학생 QR">▦</button>`}<a class="ib" href="../?g=${esc(x.id)}" title="설명서 · 후기 · Q&A" aria-label="${esc(x.title)} 설명서와 후기">📖</a></div></div></article>`;
 }
 function renderList(){
   const L=G.filter(pass);
@@ -360,6 +369,7 @@ function renderList(){
 }
 $("more").onclick=()=>{st.limit+=24;renderList()};
 document.addEventListener("click",e=>{
+  const pw=e.target.closest(".pw9");if(pw){pw.classList.toggle("on");clearTimeout(pw._t);if(pw.classList.contains("on"))pw._t=setTimeout(()=>pw.classList.remove("on"),5000);return}
   if(e.target.id==="clr"){Object.assign(st,{grade:0,subj:"",dur:"",part:"",brand:"",q:""});$("q").value="";renderFilters();renderList();return}
   const f=e.target.closest("[data-fav]");if(f){const t=f.dataset.fav;let a=LS.get("arcade-fav",[])||[];a=a.includes(t)?a.filter(v=>v!==t):[t,...a];LS.set("arcade-fav",a);renderList();renderQuick();return}
   const o=e.target.closest("[data-open]");if(o){const t=o.dataset.open;LS.set("arcade-recent",[t,...(LS.get("arcade-recent",[])||[]).filter(v=>v!==t)].slice(0,8))}
