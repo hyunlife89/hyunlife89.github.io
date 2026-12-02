@@ -46,8 +46,17 @@ button{font:inherit;color:inherit}
 .hero h1{margin:0;font-size:26px;letter-spacing:-.03em;line-height:1.25}
 .hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(transparent 62%,color-mix(in srgb,var(--accent) 70%,transparent) 62%)}
 .hero p{margin:4px 0 0;color:var(--sub);font-size:14.5px}
-.hero .acts{display:flex;gap:8px;flex-wrap:wrap}
-@media (max-width:640px){.hero{grid-template-columns:1fr}.hero h1{font-size:20px}.hero p{font-size:13px}.hero .acts{display:none}}
+.hero{grid-template-columns:1fr minmax(380px,460px)}
+.cls-big{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:var(--r-lg);background:linear-gradient(135deg,var(--brand),#2f5f52);color:#fff;text-decoration:none;box-shadow:0 8px 22px rgba(37,71,62,.25);transition:transform .2s}
+.cls-big:hover{transform:translateY(-2px)}
+.cls-big .ci{display:grid;place-items:center;flex:none;width:56px;height:56px;border-radius:14px;background:rgba(255,255,255,.15);font-size:30px}
+.cls-big .ct{flex:1;min-width:0}.cls-big b{display:block;font-size:20px;letter-spacing:-.02em;line-height:1.25}
+.cls-big small{display:block;font-size:13px;opacity:.88;margin-top:2px}
+.cls-big .cg{flex:none;height:42px;padding:0 16px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:900;font-size:15px;display:inline-flex;align-items:center}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+@media (max-width:640px){.hero h1{font-size:20px}.hero p{font-size:13px}.cls-big{padding:14px}.cls-big .ci{width:46px;height:46px;font-size:24px}.cls-big b{font-size:18px}.cls-big .cg{height:38px;padding:0 12px;font-size:14px}}
+@media (max-width:380px){.cls-big .cg{display:none}}
+@media (max-width:640px){.sh small{display:none}.sh h2{white-space:nowrap}}
 
 /* 내 바로가기 줄 */
 .quick{display:flex;gap:8px;align-items:center;overflow-x:auto;padding:10px 0 4px;scrollbar-width:none}
@@ -180,7 +189,7 @@ dialog h3{margin:0 0 6px}
 <main class="wrap">
   <section class="hero">
     <div><h1><em>배움이 모험이 되는 곳</em>, 현게임</h1><p>교사가 만들고, 학생이 경험하고, 함께 성장하는 초등 교과 학습 플랫폼</p></div>
-    <div class="acts"><a class="nb main" href="#find">🔍 수업 게임 찾기</a><a class="nb" href="/class/">🏫 우리 반 관리</a></div>
+    <a class="cls-big" id="clsBig" href="/class/"><span class="ci" aria-hidden="true">🏫</span><span class="ct"><b id="clsT">우리 반 만들기 · 관리</b><small id="clsS">반 코드 하나로 학생 기록 · 우리 반 문제 · 게임방을 한곳에서</small></span><span class="cg" id="clsG">시작하기 →</span></a>
   </section>
 
   <div class="quick" id="quick" aria-label="내 바로가기"></div>
@@ -342,7 +351,7 @@ function renderQuick(){
   const F=favs().map(by).filter(x=>x&&!isLocked(x)).slice(0,8),R=recents().map(by).filter(x=>x&&!isLocked(x)&&!F.includes(x)).slice(0,6);
   let h="";
   if(HC&&HC.code())h+=`<span class="lb">우리 반</span><a class="qc cls" href="../#teacher">● ${esc(HC.className()||"우리 반")} 문제 연결됨</a><span class="sep"></span>`;
-  else h+=`<a class="qc cls" href="/class/">🏫 우리 반 만들기 · 관리</a><span class="sep"></span>`;
+  
   if(F.length)h+=`<span class="lb">★ 즐겨찾기</span>`+F.map(it).join("");
   if(R.length)h+=(F.length?`<span class="sep"></span>`:"")+`<span class="lb">최근</span>`+R.map(it).join("");
   if(!F.length&&!R.length)h+=`<span class="lb">게임 카드의 ☆를 누르면 여기에 모여요</span>`;
@@ -377,6 +386,7 @@ document.querySelectorAll("dialog").forEach(d=>d.addEventListener("click",e=>{if
 Promise.all([fetch("games.json",{cache:"no-cache"}).then(r=>r.json()),fetch("/arcade/api/config",{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([reg,cfg])=>{
   G=reg.games||[];if(cfg&&cfg.ok)SOON=new Set(cfg.soon||[]);
   const cr=G.filter(x=>x.brand==="classroom"&&x.thumb&&!isLocked(x));const pick=cr.find(x=>x.id==="xtank")||cr[0];if(pick)$("crImg").src=pick.thumb;
+  if(HC&&HC.code()){$("clsT").textContent=(HC.className()||"우리 반")+" 관리하기";$("clsS").textContent="학생 기록 · 우리 반 문제 · 시간표 · 게임방";$("clsG").textContent="열기 →"}
   $("islGo").href=link("/island/");$("sdGo").href=link("/sangdan/");
   const u=new URLSearchParams(location.search);if(u.get("q")){st.q=u.get("q");$("q").value=st.q}
   renderFilters();renderQuick();renderList();loadRank();
