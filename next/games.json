@@ -1,0 +1,1223 @@
+{
+ "version": "2026-12-02-draft",
+ "note": "초안 — 학년·교과·시간·참여는 선생님 확인 전",
+ "games": [
+  {
+   "id": "sangdan",
+   "title": "초등상인",
+   "legacy": [
+    "상인전"
+   ],
+   "aliases": [
+    "상인전",
+    "초등 상인",
+    "초등상인전",
+    "꼬마 상단의 대모험",
+    "꼬마상단",
+    "거상",
+    "조선",
+    "역사"
+   ],
+   "brand": "merchant",
+   "route": "/sangdan/",
+   "thumb": "../thumbs/sangdan.jpg?v=1202b",
+   "desc": "꼬마 상인이 되어 조선 팔도 장터를 누비며 장사하고, 고장 이야기를 풀고, 도깨비 우두머리를 공략하는 오래 키우는 게임! 시즌 0 「첫 장날」 성장 3배 (~12월 31일)",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "국어",
+    "수학",
+    "사회"
+   ],
+   "subjectText": "국·수·사·과 (교과 퀘스트)",
+   "duration": "long",
+   "durationText": "장기 활동",
+   "participation": [
+    "개인",
+    "학급 전체"
+   ],
+   "participationText": "개인 · 학급 전체",
+   "goal": "장기 성장 활동",
+   "launch": "세계 입장",
+   "customQuestions": false,
+   "status": "public",
+   "sort": 10
+  },
+  {
+   "id": "island",
+   "title": "모여봐요 초등섬",
+   "legacy": [],
+   "aliases": [
+    "초등섬",
+    "과학섬",
+    "과학섬 생활",
+    "동물섬",
+    "텃밭",
+    "햇살 텃밭"
+   ],
+   "brand": "island",
+   "route": "/island/",
+   "thumb": "../thumbs/island.jpg?v=1796188525",
+   "desc": "문제를 풀며 내 섬을 키우는 3D 힐링 게임",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "문제은행",
+    "국어",
+    "수학",
+    "사회",
+    "과학"
+   ],
+   "subjectText": "전 과목 문제은행(국·수·사·과·영)",
+   "duration": "long",
+   "durationText": "장기 활동 (5~15분씩)",
+   "participation": [
+    "개인"
+   ],
+   "participationText": "개인 · 친구 섬 방문",
+   "goal": "복습 · 장기 성장 활동",
+   "launch": "세계 입장",
+   "customQuestions": true,
+   "status": "public",
+   "sort": 20
+  },
+  {
+   "id": "closet",
+   "title": "내 옷장을 부탁해",
+   "legacy": [],
+   "aliases": [
+    "바느질",
+    "옷"
+   ],
+   "brand": "island",
+   "route": "/closet/",
+   "thumb": "../thumbs/closet.jpg?v=1",
+   "desc": "친구 옷장의 옷을 고쳐서 상황에 맞게 코디하는 실과 게임",
+   "grades": [
+    5,
+    6
+   ],
+   "gradeText": "5~6",
+   "subjects": [
+    "실과"
+   ],
+   "subjectText": "실과 (옷·바느질)",
+   "duration": "one",
+   "durationText": "한 차시",
+   "participation": [
+    "학급 전체"
+   ],
+   "participationText": "학급 전체",
+   "goal": "개념 체험",
+   "launch": "방 만들기",
+   "customQuestions": false,
+   "status": "public",
+   "sort": 30
+  },
+  {
+   "id": "market",
+   "title": "섬 장터",
+   "legacy": [],
+   "aliases": [
+    "오일장",
+    "장터"
+   ],
+   "brand": "island",
+   "route": "/market/",
+   "thumb": null,
+   "desc": "",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6 (학년별 계산)",
+   "subjects": [
+    "수학"
+   ],
+   "subjectText": "수학 (사칙연산)",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "학급 전체"
+   ],
+   "participationText": "학급 전체 · 학생 간 거래",
+   "goal": "개념 체험 · 복습",
+   "launch": "방 만들기",
+   "customQuestions": false,
+   "status": "development",
+   "sort": 40
+  },
+  {
+   "id": "trade",
+   "title": "무역항",
+   "legacy": [],
+   "aliases": [
+    "무역",
+    "수출",
+    "수입"
+   ],
+   "brand": "island",
+   "route": null,
+   "thumb": null,
+   "desc": "",
+   "grades": [
+    6
+   ],
+   "gradeText": "6",
+   "subjects": [
+    "사회"
+   ],
+   "subjectText": "사회 (세계 여러 나라와의 경제 교류)",
+   "duration": "one",
+   "durationText": "한 차시",
+   "participation": [
+    "모둠"
+   ],
+   "participationText": "모둠 (모둠 = 나라)",
+   "goal": "개념 체험 · 협동 프로젝트",
+   "launch": "방 만들기",
+   "customQuestions": false,
+   "status": "development",
+   "sort": 50
+  },
+  {
+   "id": "yut",
+   "title": "윷놀이",
+   "legacy": [],
+   "aliases": [],
+   "brand": "classroom",
+   "route": "/yut/",
+   "thumb": "../thumbs/yut.jpg?v=1795440000",
+   "desc": "3D 초등섬 윷판에서 윷을 던져 말을 업고 잡아요! 문제 칸에 멈추면 문제를 맞혀 한 번 더. 한 화면이나 노트북 한 대에 한 명씩.",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "문제은행",
+    "국어",
+    "수학",
+    "사회",
+    "과학"
+   ],
+   "subjectText": "전 과목 문제은행(국·수·사·과·영)",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "학급 전체"
+   ],
+   "participationText": "학급 전체 (한 화면 또는 1인 1기기)",
+   "goal": "복습",
+   "launch": "바로 시작",
+   "customQuestions": true,
+   "status": "public",
+   "sort": 60
+  },
+  {
+   "id": "marble",
+   "title": "마블",
+   "legacy": [],
+   "aliases": [],
+   "brand": "classroom",
+   "route": "/marble/",
+   "thumb": "../thumbs/marble.jpg?v=1795960000",
+   "desc": "모두의 마블처럼 3D 초등섬을 돌며 땅을 사고 랜드마크를 세워요. 땅 사기·통행료 방패는 문제로! 한 화면이나 노트북 한 대에 한 명씩.",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "문제은행",
+    "국어",
+    "수학",
+    "사회",
+    "과학"
+   ],
+   "subjectText": "전 과목 문제은행(국·수·사·과·영)",
+   "duration": "one",
+   "durationText": "한 차시",
+   "participation": [
+    "학급 전체"
+   ],
+   "participationText": "학급 전체 (한 화면 또는 1인 1기기)",
+   "goal": "복습",
+   "launch": "바로 시작",
+   "customQuestions": true,
+   "status": "public",
+   "sort": 70
+  },
+  {
+   "id": "relay",
+   "title": "이어달리기",
+   "legacy": [],
+   "aliases": [],
+   "brand": "classroom",
+   "route": "/relay/",
+   "thumb": "../thumbs/relay.jpg?v=1796105539",
+   "desc": "내 캐릭터로 달리는 반 대항 계주",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "문제은행",
+    "국어",
+    "수학",
+    "사회",
+    "과학"
+   ],
+   "subjectText": "전 과목 문제은행(국·수·사·과·영)",
+   "duration": "5-15",
+   "durationText": "5~15분",
+   "participation": [
+    "학급 전체"
+   ],
+   "participationText": "학급 전체 (반 대항 계주)",
+   "goal": "복습",
+   "launch": "방 만들기",
+   "customQuestions": true,
+   "status": "public",
+   "sort": 80
+  },
+  {
+   "id": "scidraw",
+   "title": "그림 릴레이",
+   "legacy": [],
+   "aliases": [
+    "캐치마인드"
+   ],
+   "brand": "classroom",
+   "route": "/scidraw/",
+   "thumb": "../thumbs/scidraw.jpg?v=1795960000",
+   "desc": "10초씩 이어 그리고 맨 뒤 탐정이 맞혀요! 과학·전과목·영어 낱말로 조별 그림 릴레이, 초성 힌트까지. 선생님 TV가 방, 학생은 각자 기기로.",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "과학",
+    "영어"
+   ],
+   "subjectText": "과학·전과목·영어 낱말",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "모둠"
+   ],
+   "participationText": "모둠 (조별)",
+   "goal": "도입 · 복습",
+   "launch": "방 만들기",
+   "customQuestions": false,
+   "status": "public",
+   "sort": 90
+  },
+  {
+   "id": "defense",
+   "title": "방어작전",
+   "legacy": [],
+   "aliases": [
+    "과학섬 방어작전",
+    "등대섬 수비대"
+   ],
+   "brand": "classroom",
+   "route": "/defense/",
+   "thumb": "../thumbs/tank.jpg?v=1795440000",
+   "desc": "바다 괴물을 막는 3D 해안 방어 (2~4명 협동)",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "문제은행",
+    "국어",
+    "수학",
+    "사회",
+    "과학"
+   ],
+   "subjectText": "전 과목 문제은행(국·수·사·과·영)",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "협동"
+   ],
+   "participationText": "협동 (2~4명)",
+   "goal": "복습",
+   "launch": "방 만들기 · 혼자",
+   "customQuestions": true,
+   "status": "public",
+   "sort": 100
+  },
+  {
+   "id": "escape",
+   "title": "밤의 교실 탈출",
+   "legacy": [],
+   "aliases": [
+    "밤의 과학실 탈출",
+    "방탈출"
+   ],
+   "brand": "classroom",
+   "route": "/escape/",
+   "thumb": "../thumbs/escape.jpg?v=1795440000",
+   "desc": "불 꺼진 과학실, 문제를 풀어 탈출해요",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "문제은행",
+    "국어",
+    "수학",
+    "사회",
+    "과학"
+   ],
+   "subjectText": "전 과목 문제은행(국·수·사·과·영)",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "개인",
+    "협동"
+   ],
+   "participationText": "협동 (2~4명) · 혼자",
+   "goal": "복습 · 형성평가",
+   "launch": "방 만들기 · 혼자",
+   "customQuestions": true,
+   "status": "public",
+   "sort": 110
+  },
+  {
+   "id": "xtank",
+   "title": "우당탕 탱크 스쿨",
+   "legacy": [
+    "엑스탱크 스쿨"
+   ],
+   "aliases": [
+    "엑스탱크",
+    "엑스탱크 스쿨",
+    "탱크"
+   ],
+   "brand": "classroom",
+   "route": "/xtank/",
+   "thumb": "../thumbs/xtank.jpg?v=1794014000",
+   "desc": "교실을 누비는 3D 탱크 대전 (최대 40명)",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "문제은행",
+    "국어",
+    "수학",
+    "사회",
+    "과학"
+   ],
+   "subjectText": "전 과목 문제은행(국·수·사·과·영)",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "대전"
+   ],
+   "participationText": "대전 (최대 40명)",
+   "goal": "복습",
+   "launch": "방 만들기",
+   "customQuestions": true,
+   "status": "public",
+   "sort": 120
+  },
+  {
+   "id": "fortress",
+   "title": "포트리스",
+   "legacy": [],
+   "aliases": [],
+   "brand": "classroom",
+   "route": "/fortress/",
+   "thumb": "../thumbs/fortress.jpg?v=1795440000",
+   "desc": "각도·힘을 맞춰 쏘는 턴제 탱크 대전 (2~8명)",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "문제은행",
+    "국어",
+    "수학",
+    "사회",
+    "과학"
+   ],
+   "subjectText": "전 과목 문제은행(국·수·사·과·영)",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "대전"
+   ],
+   "participationText": "대전 (2~8명)",
+   "goal": "복습",
+   "launch": "방 만들기",
+   "customQuestions": true,
+   "status": "public",
+   "sort": 130
+  },
+  {
+   "id": "sus",
+   "title": "지금 우리 학교는",
+   "legacy": [],
+   "aliases": [
+    "수상한 과학실",
+    "어몽어스",
+    "추리"
+   ],
+   "brand": "classroom",
+   "route": "/sus/",
+   "thumb": "../thumbs/sus.jpg?v=1795440000",
+   "desc": "학교 곳곳의 과제를 끝내고 숨은 방해꾼을 찾는 2D 추리 게임! 회의는 입으로, 투표는 익명. 모둠별 방 나누기 · 학교/놀이공원 맵.",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "문제은행",
+    "국어",
+    "수학",
+    "사회",
+    "과학"
+   ],
+   "subjectText": "전 과목 문제은행(국·수·사·과·영)",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "모둠",
+    "학급 전체"
+   ],
+   "participationText": "학급 전체 (모둠별 방)",
+   "goal": "복습",
+   "launch": "방 만들기",
+   "customQuestions": true,
+   "status": "public",
+   "sort": 140
+  },
+  {
+   "id": "rps",
+   "title": "별 지키기 가위바위보",
+   "legacy": [],
+   "aliases": [
+    "한정 가위바위보"
+   ],
+   "brand": "classroom",
+   "route": "/rps/",
+   "thumb": "../thumbs/rps.jpg?v=1",
+   "desc": "카이지 한정 가위바위보 학생판! 묵·찌·빠 카드를 다 쓰고 별을 지켜요. 선생님 TV가 방, 학생은 각자 기기로.",
+   "grades": [
+    5,
+    6
+   ],
+   "gradeText": "5~6",
+   "subjects": [
+    "수학"
+   ],
+   "subjectText": "수학 (경우의 수·전략)",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "학급 전체"
+   ],
+   "participationText": "학급 전체",
+   "goal": "개념 체험",
+   "launch": "방 만들기",
+   "customQuestions": false,
+   "status": "public",
+   "sort": 150
+  },
+  {
+   "id": "mugunghwa",
+   "title": "무궁화꽃이 피었습니다",
+   "legacy": [],
+   "aliases": [],
+   "brand": "classroom",
+   "route": "/mugunghwa/",
+   "thumb": "../thumbs/mugunghwa.jpg?v=2",
+   "desc": "해 질 녘 운동장, 거대 로봇 무궁이가 돌아보는 순간! 무궁이의 답이 맞으면 멈추고 틀리면 계속 달려요. 붉은 레이저에 걸리면 얼음. 문제를 연속으로 맞혀 탈출하고, 통과한 친구는 문제를 풀어 친구를 구해요. 개인전·청백전·반 전체 대 무궁이·보스전 4가지 방식.",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "문제은행",
+    "국어",
+    "수학",
+    "사회",
+    "과학"
+   ],
+   "subjectText": "전 과목 문제은행(국·수·사·과·영) (OX)",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "학급 전체"
+   ],
+   "participationText": "학급 전체",
+   "goal": "복습",
+   "launch": "방 만들기",
+   "customQuestions": true,
+   "status": "public",
+   "sort": 160
+  },
+  {
+   "id": "malttuk",
+   "title": "말뚝박기",
+   "legacy": [],
+   "aliases": [],
+   "brand": "classroom",
+   "route": "/malttuk/",
+   "thumb": "../thumbs/malttuk.jpg?v=1795440000",
+   "desc": "작전시간에 문제로 힘을 모으고, 연타로 달려 올라타고 버티는 전통놀이! 마지막은 가위바위보. 선생님 TV가 방, 학생은 각자 기기로. 친구끼리 작은 방도 만들 수 있어요.",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "문제은행",
+    "국어",
+    "수학",
+    "사회",
+    "과학"
+   ],
+   "subjectText": "전 과목 문제은행(국·수·사·과·영)",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "학급 전체"
+   ],
+   "participationText": "학급 전체",
+   "goal": "복습",
+   "launch": "방 만들기",
+   "customQuestions": true,
+   "status": "public",
+   "sort": 170
+  },
+  {
+   "id": "ojingeo",
+   "title": "오징어 가이상",
+   "legacy": [],
+   "aliases": [
+    "오징어 놀이"
+   ],
+   "brand": "classroom",
+   "route": "/ojingeo/",
+   "thumb": "../thumbs/ojingeo.jpg?v=1",
+   "desc": "깨금발로 허리를 건너 암행어사가 되고, 밀치고 버텨서 만세 지점까지! 작전시간 문제로 힘을 모으는 전통놀이 오징어 놀이. 선생님 TV가 방, 학생은 각자 기기로. 친구끼리 작은 방도 만들 수 있어요.",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "문제은행",
+    "국어",
+    "수학",
+    "사회",
+    "과학"
+   ],
+   "subjectText": "전 과목 문제은행(국·수·사·과·영)",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "학급 전체"
+   ],
+   "participationText": "학급 전체",
+   "goal": "복습",
+   "launch": "방 만들기",
+   "customQuestions": true,
+   "status": "coming",
+   "sort": 180
+  },
+  {
+   "id": "hide",
+   "title": "숨바꼭질",
+   "legacy": [],
+   "aliases": [],
+   "brand": "classroom",
+   "route": "/hide/",
+   "thumb": "../thumbs/hide.jpg?v=1795440000",
+   "desc": "초등섬 초등학교에서 하는 3D 숨바꼭질 3종! 👩‍🏫반 전체 게임(선생님 컴퓨터가 방, QR로 입장, 초등섬 별조각 보상) · 🏺못 찾겠다 꾀꼬리(판마다 바뀌는 숨을 곳에 숨고 국기 게양대에 찜, 오래 숨으면 들썩들썩, 다방구 구출, 먼저 잡힌 친구가 다음 판 술래) · 🧊술래 감염(잡히면 나도 술래, 얼음땡) · 🎭군중 속으로(학생인 척 연기하거나 물건으로 변신, 술래는 수상한 학생·물건 지목). 내 초등섬 캐릭터로 뛰어요.",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "놀이·도구"
+   ],
+   "subjectText": "(문제 없음 · 놀이)",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "학급 전체"
+   ],
+   "participationText": "학급 전체",
+   "goal": "학급 놀이",
+   "launch": "방 만들기 · 혼자",
+   "customQuestions": false,
+   "status": "public",
+   "sort": 190
+  },
+  {
+   "id": "snow",
+   "title": "눈싸움 대작전",
+   "legacy": [],
+   "aliases": [],
+   "brand": "classroom",
+   "route": "/snow/",
+   "thumb": "../thumbs/snow.jpg?v=1796105539",
+   "desc": "반 친구들이 각자 기기로 청팀·백팀! 1부엔 같은 운동장에서 눈사람 만들기, 2부엔 무한 눈덩이 눈싸움 — 손이 꽁꽁 얼면 문제로 녹여요. 🎁아이템전·👩‍🏫선생님 방·QR",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "문제은행",
+    "국어",
+    "수학",
+    "사회",
+    "과학"
+   ],
+   "subjectText": "전 과목 문제은행(국·수·사·과·영)",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "학급 전체"
+   ],
+   "participationText": "학급 전체 (청팀·백팀)",
+   "goal": "복습",
+   "launch": "방 만들기",
+   "customQuestions": false,
+   "status": "public",
+   "sort": 200
+  },
+  {
+   "id": "sportsday",
+   "title": "운동회",
+   "legacy": [],
+   "aliases": [],
+   "brand": "classroom",
+   "route": "/sportsday/",
+   "thumb": "../thumbs/sportsday.jpg?v=1795440000",
+   "desc": "청팀 vs 백팀, 반 전체가 동시에 뛰는 3D 과학 운동회! 박 터뜨리기·줄다리기·장애물 달리기·청백 판 뒤집기·이인삼각·큰 공 굴리기·탑 쌓기·이어달리기 8종목, 아이들 투표로 다음 종목 고르기. 3연속 정답 보너스, 역전 찬스, 마지막 종목 2배! 종목마다 MVP, 마지막엔 시상대 시상.",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "문제은행",
+    "국어",
+    "수학",
+    "사회",
+    "과학"
+   ],
+   "subjectText": "전 과목 문제은행(국·수·사·과·영)",
+   "duration": "one",
+   "durationText": "한 차시",
+   "participation": [
+    "학급 전체"
+   ],
+   "participationText": "학급 전체 (청팀·백팀)",
+   "goal": "복습",
+   "launch": "방 만들기",
+   "customQuestions": true,
+   "status": "coming",
+   "sort": 210
+  },
+  {
+   "id": "santa",
+   "title": "산타의 세계 배달 대작전",
+   "legacy": [],
+   "aliases": [],
+   "brand": "classroom",
+   "route": "/santa/",
+   "thumb": "../thumbs/santa.jpg?v=1796105539",
+   "desc": "내 초등섬 캐릭터가 산타가 되어 진짜 지구 위를 날며 선물 배달! 학년별 세계·우리나라 지리",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6 (학년별 지리)",
+   "subjects": [
+    "사회"
+   ],
+   "subjectText": "사회 (세계·우리나라 지리)",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "학급 전체"
+   ],
+   "participationText": "학급 전체",
+   "goal": "개념 체험",
+   "launch": "방 만들기",
+   "customQuestions": false,
+   "status": "coming",
+   "sort": 220
+  },
+  {
+   "id": "bung",
+   "title": "붕어빵 타이쿤",
+   "legacy": [],
+   "aliases": [
+    "군고구마"
+   ],
+   "brand": "classroom",
+   "route": "/bung/",
+   "thumb": "../thumbs/bung.jpg?v=1795440000",
+   "desc": "모둠 친구 2~4명이 한 포장마차에서 역할을 나눠요. 반죽·뒤집기, 속·꺼내기, 손님 응대, 재료 구하기(문제). 주문은 응대 담당만 보여서 서로 말해야 해요. 날마다 장소와 겨울 날씨가 바뀌고, 급한·까다로운·박사님 손님이 와요. 주문 난이도·우리 반 문제도 고를 수 있어요. 혼자서도 할 수 있어요.",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "문제은행",
+    "국어",
+    "수학",
+    "사회",
+    "과학"
+   ],
+   "subjectText": "전 과목 문제은행(국·수·사·과·영)",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "개인",
+    "모둠"
+   ],
+   "participationText": "모둠 (2~4명) · 혼자",
+   "goal": "복습",
+   "launch": "방 만들기 · 혼자",
+   "customQuestions": true,
+   "status": "public",
+   "sort": 230
+  },
+  {
+   "id": "sand",
+   "title": "샌드위치 타이쿤",
+   "legacy": [],
+   "aliases": [],
+   "brand": "classroom",
+   "route": "/sand/",
+   "thumb": "../thumbs/sand.jpg?v=1795440000",
+   "desc": "골라 만드는 샌드위치 가게! 모둠 2~4명이 만드는 줄에 서서 빵·메인·굽기 → 채소·소스 → 주문·포장으로 주문서를 넘겨요. 주문과 똑같을수록 별점·팁이 올라가고, 재료는 문제로 채워요. 식물 수수께끼 주문·단골 손님·가게 꾸미기까지! 혼자서도 할 수 있어요.",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "문제은행",
+    "국어",
+    "수학",
+    "사회",
+    "과학"
+   ],
+   "subjectText": "전 과목 문제은행(국·수·사·과·영)",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "개인",
+    "모둠"
+   ],
+   "participationText": "모둠 (2~4명) · 혼자",
+   "goal": "복습",
+   "launch": "방 만들기 · 혼자",
+   "customQuestions": false,
+   "status": "public",
+   "sort": 240
+  },
+  {
+   "id": "fridge",
+   "title": "내 냉장고를 부탁해",
+   "legacy": [],
+   "aliases": [
+    "요리"
+   ],
+   "brand": "classroom",
+   "route": "/fridge/",
+   "thumb": "../thumbs/fridge.jpg?v=3",
+   "desc": "친구 냉장고 재료로 요리하는 3D 실과 게임",
+   "grades": [
+    5,
+    6
+   ],
+   "gradeText": "5~6",
+   "subjects": [
+    "실과"
+   ],
+   "subjectText": "실과 (요리)",
+   "duration": "one",
+   "durationText": "한 차시",
+   "participation": [
+    "학급 전체"
+   ],
+   "participationText": "학급 전체",
+   "goal": "개념 체험",
+   "launch": "방 만들기",
+   "customQuestions": false,
+   "status": "public",
+   "sort": 250
+  },
+  {
+   "id": "robot",
+   "title": "로봇 대결 아레나",
+   "legacy": [],
+   "aliases": [],
+   "brand": "classroom",
+   "route": "/robot/",
+   "thumb": "../thumbs/robot.jpg?v=2",
+   "desc": "블록으로 작전을 짜면 내 로봇이 코드대로 싸워요! 미션 3개로 순차·반복·선택을 익히고 스모·격투에서 컴퓨터 로봇과 겨뤄요. 엔트리와 같은 블록 이름, 반 리그 대결도 가능.",
+   "grades": [
+    5,
+    6
+   ],
+   "gradeText": "5~6",
+   "subjects": [
+    "실과"
+   ],
+   "subjectText": "실과 (코딩: 순차·반복·선택)",
+   "duration": "one",
+   "durationText": "한 차시",
+   "participation": [
+    "개인",
+    "학급 전체"
+   ],
+   "participationText": "개인 · 반 리그",
+   "goal": "개념 체험",
+   "launch": "바로 시작",
+   "customQuestions": false,
+   "status": "public",
+   "sort": 260
+  },
+  {
+   "id": "alkkagi",
+   "title": "알까기 명인전",
+   "legacy": [],
+   "aliases": [],
+   "brand": "classroom",
+   "route": "/alkkagi/",
+   "thumb": "../thumbs/alkkagi.jpg",
+   "desc": "바둑돌 튕기기 대결! 이기면 티어가 올라가요",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "놀이·도구"
+   ],
+   "subjectText": "(문제 없음 · 놀이)",
+   "duration": "5-15",
+   "durationText": "5~15분",
+   "participation": [
+    "대전"
+   ],
+   "participationText": "대전 (1:1 · 2:2)",
+   "goal": "학급 놀이",
+   "launch": "바로 시작",
+   "customQuestions": false,
+   "status": "public",
+   "sort": 270
+  },
+  {
+   "id": "samul",
+   "title": "사물놀이 한마당",
+   "legacy": [],
+   "aliases": [],
+   "brand": "classroom",
+   "route": "/samul/",
+   "thumb": "../thumbs/samul.jpg?v=1",
+   "desc": "사물놀이 장단을 치는 국악 리듬게임",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "음악"
+   ],
+   "subjectText": "음악 (국악 장단)",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "개인",
+    "학급 전체"
+   ],
+   "participationText": "개인 · 학급 전체",
+   "goal": "개념 체험",
+   "launch": "바로 시작",
+   "customQuestions": false,
+   "status": "coming",
+   "sort": 280
+  },
+  {
+   "id": "picturebook",
+   "title": "우리 반 그림책 공방",
+   "legacy": [],
+   "aliases": [],
+   "brand": "tool",
+   "route": "/picturebook/",
+   "thumb": "../thumbs/picturebook.jpg?v=2",
+   "desc": "몇 주 동안 반 친구들과 진짜 그림책을 만들어요! 아이디어 → 인물 → 글 → 콘티 → 그림 → 출판 15단계, 반 전체/모둠 모드, PDF 인쇄 · 오디오북 · 학부모 응원.",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "국어",
+    "미술"
+   ],
+   "subjectText": "국어 · 미술",
+   "duration": "multi",
+   "durationText": "여러 차시",
+   "participation": [
+    "모둠",
+    "학급 전체"
+   ],
+   "participationText": "학급 전체 · 모둠",
+   "goal": "협동 프로젝트",
+   "launch": "수업 도구",
+   "customQuestions": false,
+   "status": "public",
+   "sort": 290
+  },
+  {
+   "id": "story",
+   "title": "이어쓰기 교실",
+   "legacy": [],
+   "aliases": [],
+   "brand": "tool",
+   "route": "/story/",
+   "thumb": "../thumbs/story.jpg?v=1796105540",
+   "desc": "반 전체가 한 문장씩 이어 쓰는 이야기",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "국어"
+   ],
+   "subjectText": "국어 (글쓰기)",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "학급 전체"
+   ],
+   "participationText": "학급 전체",
+   "goal": "협동 프로젝트",
+   "launch": "수업 도구",
+   "customQuestions": false,
+   "status": "public",
+   "sort": 300
+  },
+  {
+   "id": "draw",
+   "title": "이어그리기 교실",
+   "legacy": [],
+   "aliases": [],
+   "brand": "tool",
+   "route": "/draw/",
+   "thumb": "../thumbs/draw.jpg?v=1796105539",
+   "desc": "이어 그리는 그림책 + 그림 맞히기",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "국어",
+    "미술"
+   ],
+   "subjectText": "국어 · 미술",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "학급 전체"
+   ],
+   "participationText": "학급 전체",
+   "goal": "협동 프로젝트",
+   "launch": "수업 도구",
+   "customQuestions": false,
+   "status": "public",
+   "sort": 310
+  },
+  {
+   "id": "seat",
+   "title": "랜덤 뽑기",
+   "legacy": [],
+   "aliases": [
+    "뽑기",
+    "자리배치"
+   ],
+   "brand": "tool",
+   "route": "/seat/",
+   "thumb": "../thumbs/seat.jpg?v=1796105539",
+   "desc": "이어그리기 교실의 뽑기 연출 그대로! 한 명·여러 명 뽑기와 모둠·짝 자리 뽑기를 해요.",
+   "grades": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "전 학년",
+   "subjects": [
+    "놀이·도구"
+   ],
+   "subjectText": "(수업 도구)",
+   "duration": "u5",
+   "durationText": "5분 이내",
+   "participation": [
+    "학급 전체"
+   ],
+   "participationText": "학급 전체",
+   "goal": "학급 운영",
+   "launch": "수업 도구",
+   "customQuestions": false,
+   "status": "public",
+   "sort": 320
+  },
+  {
+   "id": "noraebang",
+   "title": "노래방",
+   "legacy": [],
+   "aliases": [],
+   "brand": "tool",
+   "route": "/noraebang/",
+   "thumb": "../thumbs/noraebang.jpg?v=1796105539",
+   "desc": "전자칠판으로 부르는 교실 노래방! 마이크 채점, 춤 영상, 학생 기기로 예약·응원",
+   "grades": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "전 학년",
+   "subjects": [
+    "음악"
+   ],
+   "subjectText": "음악 · 학급 행사",
+   "duration": "15-30",
+   "durationText": "15~30분",
+   "participation": [
+    "학급 전체"
+   ],
+   "participationText": "학급 전체",
+   "goal": "학급 행사",
+   "launch": "수업 도구",
+   "customQuestions": false,
+   "status": "public",
+   "sort": 330
+  },
+  {
+   "id": "pilsa",
+   "title": "명심 필사실",
+   "legacy": [],
+   "aliases": [
+    "명심보감"
+   ],
+   "brand": "tool",
+   "route": "/pilsa/",
+   "thumb": "../thumbs/pilsa.jpg?v=1",
+   "desc": "명심보감 구절을 따라 쓰며 반성해요",
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "gradeText": "3~6",
+   "subjects": [
+    "도덕·생활"
+   ],
+   "subjectText": "생활지도 · 인성",
+   "duration": "5-15",
+   "durationText": "5~15분",
+   "participation": [
+    "개인"
+   ],
+   "participationText": "개인",
+   "goal": "생활지도",
+   "launch": "수업 도구",
+   "customQuestions": false,
+   "status": "public",
+   "sort": 340
+  }
+ ]
+}
