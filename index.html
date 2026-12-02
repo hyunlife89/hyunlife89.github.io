@@ -47,7 +47,7 @@ button{font:inherit;color:inherit}
 .hero p{margin:4px 0 0;color:var(--sub);font-size:14.5px}
 .hero{grid-template-columns:1fr}
 .findgrid{display:grid;grid-template-columns:1fr 300px;grid-template-rows:1fr auto;gap:10px 14px;align-items:stretch}
-.findgrid .filters{grid-row:1/3;align-content:center}
+.findgrid .filters{grid-row:1/3;align-content:space-evenly}
 .pwbox{display:grid;gap:4px;justify-items:stretch;min-width:0}.pwbox small{justify-self:center}
 .pwbox small{font-size:11.5px;color:var(--sub);text-align:center}
 .pw9{display:flex;align-items:center;gap:8px;width:100%;justify-content:center;height:46px;padding:0 12px;border-radius:12px;border:1.5px dashed color-mix(in srgb,var(--accent) 80%,var(--line));background:color-mix(in srgb,var(--accent) 16%,var(--surface));cursor:pointer;font-weight:800;font-size:14px;color:var(--ink)}
@@ -254,6 +254,10 @@ dialog h3{margin:0 0 6px}
 #infoD .ib2.ifr iframe{flex:1;width:100%;min-height:62vh;border:0;background:#fff}
 #infoD .ifbar{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 12px;font-size:12.5px;color:var(--sub);border-bottom:1px solid var(--line)}
 #infoD .ifbar a{font-weight:800;color:var(--brand);text-decoration:none}
+
+/* 2026-12-03 3차: 새로 나온 게임 썸네일 밑 설명서 버튼 */
+.nwl{display:flex;flex-direction:column;gap:6px;flex:none;width:112px}
+.nw .nwm{width:112px;height:34px;font-size:13.5px}
 
 /* 2026-12-03 카드 별점·후기 (누구나 보기) */
 .rvl{display:flex;align-items:center;gap:6px;flex-wrap:wrap;border:0;background:none;padding:0;margin:0;cursor:pointer;font-size:13px;color:var(--sub);text-align:left}
@@ -482,7 +486,7 @@ const md=d=>{const m=String(d||"").match(/\d{4}-(\d{2})-(\d{2})/);return m?(+m[1
 function renderNew(){
   const L=G.filter(x=>!isLocked(x)&&ageDays(x)<=30).sort((a,b)=>ageDays(a)-ageDays(b)).slice(0,4);
   $("newSec").hidden=!L.length;if(!L.length)return;
-  $("news").innerHTML=L.map(x=>`<a class="nw" href="${esc(link(x.route))}" data-open="${esc(x.title)}">${x.thumb?`<img src="${esc(x.thumb)}" alt="" loading="lazy">`:'<span class="ph2"></span>'}<span class="t"><span class="tg">NEW · ${esc(md(OPENED[x.title]))} 공개</span><b>${esc(x.title)}</b><span class="d">${esc(x.desc)}</span><span class="m">${esc(x.gradeText)}학년 · ${esc(x.subjects[0]||"")} · ${esc(x.participationText)}</span></span></a>`).join("");
+  $("news").innerHTML=L.map(x=>`<a class="nw" href="${esc(link(x.route))}" data-open="${esc(x.title)}"><span class="nwl">${x.thumb?`<img src="${esc(x.thumb)}" alt="" loading="lazy">`:'<span class="ph2"></span>'}<button class="ib manb nwm" type="button" data-info="${esc(x.id)}" data-tab="man" aria-label="${esc(x.title)} 설명서"><span aria-hidden="true">📘</span>설명서</button></span><span class="t"><span class="tg">NEW · ${esc(md(OPENED[x.title]))} 공개</span><b>${esc(x.title)}</b><span class="d">${esc(x.desc)}</span><span class="m">${esc(x.gradeText)}학년 · ${esc(x.subjects[0]||"")} · ${esc(x.participationText)}</span></span></a>`).join("");
 }
 const score=x=>{const r=rk(x);return r?r.p*1e6+(r.h||0):0};
 
@@ -524,7 +528,7 @@ document.addEventListener("click",e=>{
   const pw=e.target.closest(".pw9");if(pw){pw.classList.toggle("on");clearTimeout(pw._t);if(pw.classList.contains("on"))pw._t=setTimeout(()=>pw.classList.remove("on"),5000);return}
   if(e.target.id==="clr"){Object.assign(st,{grade:0,subj:"",dur:"",part:"",brand:"",q:""});$("q").value="";renderFilters();renderList();return}
   const f=e.target.closest("[data-fav]");if(f){const t=f.dataset.fav;let a=LS.get("arcade-fav",[])||[];a=a.includes(t)?a.filter(v=>v!==t):[t,...a];LS.set("arcade-fav",a);renderList();renderQuick();return}
-  const o=e.target.closest("[data-open]");if(o){const t=o.dataset.open;LS.set("arcade-recent",[t,...(LS.get("arcade-recent",[])||[]).filter(v=>v!==t)].slice(0,8))}
+  const o=!e.target.closest("[data-info]")&&e.target.closest("[data-open]");if(o){const t=o.dataset.open;LS.set("arcade-recent",[t,...(LS.get("arcade-recent",[])||[]).filter(v=>v!==t)].slice(0,8))}
   const q=e.target.closest("[data-qr]");if(q){const x=G.find(g=>g.id===q.dataset.qr);if(x)openQR(x);return}
   const b=e.target.closest("[data-brand]");if(b){st.brand=b.dataset.brand;st.limit=60;renderList();$("list").scrollIntoView({behavior:"smooth"});return}
   if(e.target.matches("[data-close]"))e.target.closest("dialog").close();
