@@ -1,4 +1,4 @@
-/* 상인전 오픈 카운트다운 — 현게임 홈 왼쪽 아래 작은 배지 (12월 2일 오픈, 12월 31일까지 표시) */
+/* 초등상인 오픈 카운트다운 — 현게임 홈 왼쪽 아래 작은 배지 (12월 2일 오픈, 12월 31일까지 표시) */
 (function () {
   try {
     var OPEN = Date.UTC(2026, 11, 1, 15, 0, 0);   // 2026-12-02 00:00 (한국 시간)
@@ -23,8 +23,8 @@
       '@media (max-width:520px){#sdDday{left:8px;bottom:8px;padding:6px 26px 6px 8px}#sdDday b{font-size:16px;min-width:48px}#sdDday span{font-size:11px}#sdDday span em{font-size:14px}}';
     var a = document.createElement('a');
     a.id = 'sdDday'; a.href = '/arcade/intro/sangdan/'; a.target = '_blank'; a.rel = 'noopener';
-    a.title = '상인전 소개 보기';
-    a.innerHTML = '<b>' + big + '</b><span>' + small + '<em>⚔ 상인전</em></span><i title="닫기">✕</i>';
+    a.title = '초등상인 소개 보기';
+    a.innerHTML = '<b>' + big + '</b><span>' + small + '<em>⚔ 초등상인</em></span><i title="닫기">✕</i>';
     a.querySelector('i').addEventListener('click', function (e) {
       e.preventDefault(); e.stopPropagation(); a.remove();
       try { sessionStorage.setItem('sd_dday_x', '1'); } catch (x) {}
