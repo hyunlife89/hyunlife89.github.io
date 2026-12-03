@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>초등섬 무역항 소개</title>
+<meta name="description" content="현게임 게임 19개 소개 — 버튼 한 번으로 복사해 학교 홈페이지·인디스쿨·블로그에 그대로 붙여넣기">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+/* Layout: sticky copy toolbar on top, the paste-ready article below on a white sheet */
+:root{--bg:#eef1f6;--sheet:#fff;--ink:#1b2130;--muted:#5a6375;--line:#d9dde5;--blue:#2f6bff;--yel:#ffd23f;--ok:#14915a}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",system-ui,sans-serif;padding-top:env(safe-area-inset-top,0px)}
+.bar{position:sticky;top:0;z-index:10;background:#151a26;color:#fff;padding:12px max(16px,env(safe-area-inset-left,0px)) 12px max(16px,env(safe-area-inset-right,0px));box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.bar .in{max-width:860px;margin:0 auto;display:grid;gap:10px}
+.bar .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.bar h1{margin:0 auto 0 0;font-size:17px;font-weight:900}
+.big{font:inherit;font-weight:900;font-size:15px;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.big.main{background:var(--yel);color:#14171f}.big.sub{background:#2a3247;color:#fff;border:1.5px solid #4a5677}
+.big:hover{filter:brightness(1.06)}.big:focus-visible,.one:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.games{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:thin}
+.games span{flex:none;font-size:12.5px;color:#aab3c8;align-self:center;margin-right:2px}
+.one{flex:none;font:inherit;font-size:13px;font-weight:700;border:1.5px solid #4a5677;background:transparent;color:#e7ebf5;border-radius:999px;padding:5px 11px;cursor:pointer;white-space:nowrap}
+.one:hover{background:#2a3247}a.one{text-decoration:none;display:inline-block}a.one.on{background:#ffd23f;color:#14171f;border-color:#ffd23f}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(20px);opacity:0;background:var(--ok);color:#fff;font-weight:800;padding:12px 18px;border-radius:12px;transition:.25s;z-index:20;max-width:calc(100% - 32px);text-align:center}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.wrap{padding:22px max(16px,env(safe-area-inset-left,0px)) 60px max(16px,env(safe-area-inset-right,0px))}
+.tip{max-width:860px;margin:0 auto 16px;background:#fff8e1;border:1.5px solid #f2d27a;border-radius:12px;padding:12px 16px;font-size:14.5px;line-height:1.7}
+.tip b{font-weight:900}
+.sheet{max-width:860px;margin:0 auto;background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:32px clamp(16px,4vw,44px);box-shadow:0 6px 24px rgba(20,30,60,.06)}
+.sheet section{scroll-margin-top:150px}
+.sheet table{display:block;overflow-x:auto}
+@media (max-width:560px){.bar h1{width:100%}.big{font-size:14px;padding:9px 12px}}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+</style></head>
+<body>
+<div class="bar"><div class="in">
+  <div class="row"><h1>초등섬 무역항 소개</h1>
+    <button class="big main" type="button" id="cpAll">📋 이 소개 복사</button>
+    <button class="big sub" type="button" id="cpHtml">&lt;/&gt; HTML 코드 복사</button></div>
+  <div class="games"><span>다른 게임:</span><a class="one on" href="../trade/">🚢 초등섬 무역항</a><a class="one" href="../market/">🏪 초등섬 장터</a><a class="one" href="../folk3/">🎎 전통놀이 3종</a><a class="one" href="../closet/">👗 내 옷장을 부탁해</a><a class="one" href="../island/">모여봐요 초등섬</a><a class="one" href="../snow/">눈싸움 대작전</a><a class="one" href="../story/">이어쓰기 교실</a><a class="one" href="../draw/">이어그리기 교실</a><a class="one" href="../relay/">이어달리기</a><a class="one" href="../marble/">마블</a><a class="one" href="../alkkagi/">알까기 명인전</a><a class="one" href="../fortress/">포트리스</a><a class="one" href="../xtank/">우당탕 탱크 스쿨</a><a class="one" href="../escape/">밤의 교실 탈출</a><a class="one" href="../fridge/">내 냉장고를 부탁해</a><a class="one" href="../delivery/">창업의 민족</a><a class="one" href="../pilsa/">명심 필사실</a><a class="one" href="../rps/">별 지키기 가위바위보</a><a class="one" href="../noraebang/">노래방</a><a class="one" href="../scidraw/">그림 릴레이</a><a class="one" href="../sus/">지금 우리 학교는</a><a class="one" href="../picturebook/">우리 반 그림책 공방</a><a class="one" href="../bung/">붕어빵 타이쿤</a><a class="one" href="../malttuk/">말뚝박기</a><a class="one" href="../mugunghwa/">무궁화꽃이 피었습니다</a><a class="one" href="../robot/">로봇 대결 아레나</a><a class="one" href="../sand/">샌드위치 타이쿤</a><a class="one" href="../sangdan/">초등상인</a></div>
+</div></div>
+<div class="wrap">
+  <div class="tip"><b>쓰는 법</b> · [📋 이 소개 복사]를 누른 뒤, 붙여 넣을 게시판 글쓰기 창에서 <b>Ctrl+V</b> 하면 제목·목록·사진이 그대로 들어가요. 사진은 현게임 서버에 올라가 있는 주소로 연결돼서 따로 올리지 않아도 돼요.<br>
+  게시판에 'HTML 편집(소스 보기)'이 있다면 [&lt;/&gt; HTML 코드 복사]가 더 정확해요. 플레이 영상은 붙여 넣으면 <b>움직이는 그림(GIF)</b>으로 들어가서 어느 게시판에서도 보여요. 그림을 누르면 전체 영상이 열려요. HTML 코드 복사는 영상 플레이어 그대로 들어가요.</div>
+  <article class="sheet" id="sheet">
+<section data-game="trade" id="g-trade">
+<h2 style="margin:44px 0 6px;font-size:24px;font-weight:800;color:#1b2130;border-bottom:3px solid #2f6bff;padding-bottom:6px">초등섬 무역항</h2>
+<p style="margin:0 0 10px;font-size:14px;font-weight:700;color:#2f6bff">모둠 협동 (모둠 = 나라) · 6학년 사회 「세계 여러 나라와의 경제 교류」 · 한 차시(40분) · 초등섬 시리즈</p>
+<p style="margin:10px 0 12px;font-size:17.5px;line-height:1.75;font-weight:700;color:#1b2130">모둠 하나가 <b>섬나라 하나</b>가 되어 원자재를 수입하고, 물건을 만들어 수출해요. 우리 나라에 없는 것을 다른 나라와 주고받으며 <b>왜 무역을 하는지</b>, 무역 전과 후 생활이 어떻게 달라지는지 몸으로 경험해요.</p>
+<p style="margin:8px 0;font-size:16px;line-height:1.8;color:#1b2130">모둠 안에서 <b>외교관</b>(거래 제안·수락), <b>공장장</b>(생산), <b>선장</b>(배 출항), <b>재무관</b>(금고·큰 지출 승인)으로 역할을 나눠요. 한 명이 자리를 비우면 다른 친구가 대신할 수 있어요. 모둠이 적으면 빈 나라는 컴퓨터가 맡아요.</p>
+<p style="margin:8px 0;font-size:16px;line-height:1.8;color:#1b2130"><a style="display:inline-block;margin:6px 0 4px;padding:8px 14px;background:#2f6bff;color:#fff;border-radius:8px;font-weight:700;font-size:15px;text-decoration:none" href="https://hyungame.duckdns.org/trade/">▶ 게임 바로 열기</a> &nbsp;<a style="display:inline-block;margin:6px 0 4px;padding:8px 14px;background:#ffd23f;color:#14171f;border-radius:8px;font-weight:700;font-size:15px;text-decoration:none" href="https://hyungame.duckdns.org/arcade/">🎮 현게임 전체 게임 보기</a></p>
+<h3 style="margin:22px 0 8px;font-size:18px;font-weight:800;color:#1b2130">플레이 영상</h3><div class="v-live"><p style="margin:0 0 6px"><video controls playsinline preload="metadata" poster="https://hyungame.duckdns.org/arcade/intro/img/trade_6.jpg?v=1203" style="display:block;width:100%;max-width:760px;border-radius:8px;border:1px solid #d9dde5;background:#000" src="https://hyungame.duckdns.org/arcade/intro/video/trade.mp4?v=1203"></video></p></div><template class="v-copy"><p style="margin:0 0 6px"><a href="https://hyungame.duckdns.org/arcade/intro/video/trade.mp4?v=1203"><img src="https://hyungame.duckdns.org/arcade/intro/gif/trade.gif?v=1203" alt="초등섬 무역항 플레이 장면" style="display:block;width:100%;max-width:760px;height:auto;border-radius:8px;border:1px solid #d9dde5"></a></p></template><p style="margin:16px 0 6px;font-size:15.5px;line-height:1.6;color:#1b2130">▶ <a style="color:#2f6bff;text-decoration:underline" href="https://hyungame.duckdns.org/arcade/intro/video/trade.mp4?v=1203">눌러서 전체 플레이 영상 보기</a> (49초, 배경음악 있음 · 방 만들기 → 역할 → 생산·거래 → 개념 문제 → 무역 전후 비교 → 보고서)</p>
+<h3 style="margin:22px 0 8px;font-size:18px;font-weight:800;color:#1b2130">수업 흐름 (40분)</h3>
+<ol style="margin:8px 0;padding-left:22px"><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>👩‍🏫 방 만들기</b> — 현게임에서 [방 만들기] → 40분·30분 프리셋을 고르고 모둠 수를 정해요. 방 번호와 QR이 크게 떠요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>🙋 입장</b> — 학생은 QR이나 방 번호로 들어와요. 선생님이 섬 고르기를 켜면 학생이 직접 고르고, 끄면 선생님이 대기실에서 끌어다 놓아 모둠을 정해요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>🔒 닫힌 바다 (무역 전)</b> — 우리 섬 자원만으로 버텨 봐요. 필요한 게 모자라 국민 행복이 잘 안 올라요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>🌊 무역 시작</b> — 원자재를 수입해 물건을 만들고, 다른 나라에 제안해 팔아요. 선장이 배를 출항시켜야 물건이 도착해요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>📰 경제 사건</b> — 중간중간 경제 사건이 일어나 상황이 바뀌어요. 선생님이 직접 일으킬 수도 있어요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130"><b>🏁 정리</b> — 무역 전·후 생활 그림 비교, 임무·상 발표, 돌아보기 글쓰기, 선생님 보고서까지 한 번에 나와요.</li></ol>
+<h3 style="margin:22px 0 8px;font-size:18px;font-weight:800;color:#1b2130">아이들이 좋아하는 점</h3>
+<ul style="margin:8px 0;padding-left:22px"><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130">3D 바다에서 우리 모둠 배가 실제로 항해해요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130">"지금 할 일" 칸이 내 역할에 맞는 다음 행동을 알려 줘서 헤매지 않아요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130">개념 문제로 무역·경제 교류를 익히고, 틀리면 힌트와 다시 풀기가 있어요.</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130">끝나면 우리 나라 생활이 무역 전보다 얼마나 나아졌는지 그림으로 보여요.</li></ul>
+<h3 style="margin:22px 0 8px;font-size:18px;font-weight:800;color:#1b2130">선생님이 할 수 있는 것</h3>
+<ul style="margin:8px 0;padding-left:22px"><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130">시작·멈춤·다음 라운드, 시간 늘리기, 사건 일으키기, 어려운 나라 지원</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130">섬 고르기 켜고 끄기, 대기실에서 끌어다 놓아 모둠 정하기, 역할 다시 나누기, 나간 학생 정리·내보내기</li><li style="margin:6px 0;font-size:16px;line-height:1.75;color:#1b2130">큰 화면 판(나라별 행복·교역국), 모둠 QR 인쇄, 수업 보고서·CSV 받기</li></ul>
+<h3 style="margin:22px 0 8px;font-size:18px;font-weight:800;color:#1b2130">화면 미리 보기</h3>
+<p style="margin:0"><img style="display:block;width:100%;max-width:760px;height:auto;border:1px solid #d9dde5;border-radius:8px;margin:0 0 6px" src="https://hyungame.duckdns.org/arcade/intro/img/trade_1.jpg?v=1203" alt="수업 방 만들기" loading="lazy"></p><p style="margin:2px 0 14px;font-size:14px;color:#5a6375">수업 방 만들기 — 40분·30분 프리셋</p><p style="margin:0"><img style="display:block;width:100%;max-width:760px;height:auto;border:1px solid #d9dde5;border-radius:8px;margin:0 0 6px" src="https://hyungame.duckdns.org/arcade/intro/img/trade_2.jpg?v=1203" alt="방 번호와 QR" loading="lazy"></p><p style="margin:2px 0 14px;font-size:14px;color:#5a6375">방 번호와 QR — 학생 입장</p><p style="margin:0"><img style="display:block;width:100%;max-width:760px;height:auto;border:1px solid #d9dde5;border-radius:8px;margin:0 0 6px" src="https://hyungame.duckdns.org/arcade/intro/img/trade_3.jpg?v=1203" alt="역할 안내" loading="lazy"></p><p style="margin:2px 0 14px;font-size:14px;color:#5a6375">모둠 = 나라, 역할 안내</p><p style="margin:0"><img style="display:block;width:100%;max-width:760px;height:auto;border:1px solid #d9dde5;border-radius:8px;margin:0 0 6px" src="https://hyungame.duckdns.org/arcade/intro/img/trade_6.jpg?v=1203" alt="거래 화면" loading="lazy"></p><p style="margin:2px 0 14px;font-size:14px;color:#5a6375">거래 화면 — 지금 할 일 · 3D 바다</p><p style="margin:0"><img style="display:block;width:100%;max-width:760px;height:auto;border:1px solid #d9dde5;border-radius:8px;margin:0 0 6px" src="https://hyungame.duckdns.org/arcade/intro/img/trade_7.jpg?v=1203" alt="개념 문제" loading="lazy"></p><p style="margin:2px 0 14px;font-size:14px;color:#5a6375">개념 문제와 힌트</p><p style="margin:0"><img style="display:block;width:100%;max-width:760px;height:auto;border:1px solid #d9dde5;border-radius:8px;margin:0 0 6px" src="https://hyungame.duckdns.org/arcade/intro/img/trade_8.jpg?v=1203" alt="선생님 화면" loading="lazy"></p><p style="margin:2px 0 14px;font-size:14px;color:#5a6375">선생님 화면 — 나라별 상황</p><p style="margin:0"><img style="display:block;width:100%;max-width:760px;height:auto;border:1px solid #d9dde5;border-radius:8px;margin:0 0 6px" src="https://hyungame.duckdns.org/arcade/intro/img/trade_9.jpg?v=1203" alt="무역 전후 비교" loading="lazy"></p><p style="margin:2px 0 14px;font-size:14px;color:#5a6375">무역 전과 후 비교</p><p style="margin:0"><img style="display:block;width:100%;max-width:760px;height:auto;border:1px solid #d9dde5;border-radius:8px;margin:0 0 6px" src="https://hyungame.duckdns.org/arcade/intro/img/trade_10.jpg?v=1203" alt="수업 보고서" loading="lazy"></p><p style="margin:2px 0 14px;font-size:14px;color:#5a6375">수업 보고서</p>
+<p style="margin:14px 0;padding:12px 16px;background:#fff8e1;border-left:5px solid #f2b705;border-radius:6px;font-size:15.5px;line-height:1.75;color:#1b2130">💡 크롬북·웨일북에서도 돌아가요. 화면이 느리면 지도 아래 「가벼운 모드」를 켜 주세요. 우리 반 관리(/class/) 6학년 사회 탭에서도 바로 열 수 있어요.</p>
+</section>
+<p style="margin:40px 0 0;font-size:13px;color:#4a5263">© 2026 현게임 · 교실 내 비영리 사용 외 복제·수정·재배포·상업적 이용 금지</p>
+  </article>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const $=id=>document.getElementById(id);
+function toast(m){const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove("on"),2600)}
+function pack(nodes,mode){const box=document.createElement("div");nodes.forEach(n=>{const c=n.cloneNode(true);
+  c.querySelectorAll(".v-live").forEach(v=>{const t=c.querySelector("template.v-copy");if(mode!=="html"&&t){v.replaceWith(t.content.cloneNode(true))}else{v.replaceWith(...v.childNodes)}});c.querySelectorAll("template").forEach(t=>t.remove());
+  c.querySelectorAll('a[href^="#"]').forEach(a=>a.replaceWith(document.createTextNode(a.textContent)));
+  c.removeAttribute("id");c.removeAttribute("data-game");box.appendChild(c)});return box}
+function nodesFor(key){return key==="all"?[...$("sheet").children]:[document.querySelector(`[data-game="${key}"]`)]}
+async function copyRich(key,label){const box=pack(nodesFor(key));const htmlStr=box.innerHTML,text=box.innerText||box.textContent;
+  try{if(!window.ClipboardItem)throw 0;await navigator.clipboard.write([new ClipboardItem({"text/html":new Blob([htmlStr],{type:"text/html"}),"text/plain":new Blob([text],{type:"text/plain"})})]);toast(label+" 복사했어요. 글쓰기 창에서 Ctrl+V 하세요")}
+  catch(e){box.style.cssText="position:fixed;left:-9999px;top:0";document.body.appendChild(box);const r=document.createRange();r.selectNodeContents(box);const s=getSelection();s.removeAllRanges();s.addRange(r);
+    let ok=false;try{ok=document.execCommand("copy")}catch(_){}s.removeAllRanges();box.remove();toast(ok?label+" 복사했어요. 글쓰기 창에서 Ctrl+V 하세요":"복사가 막혔어요. 내용을 드래그해서 직접 복사해 주세요")}}
+$("cpAll").onclick=()=>copyRich("all","소개를");
+$("cpHtml").onclick=async()=>{const code=pack(nodesFor("all"),"html").innerHTML;try{await navigator.clipboard.writeText(code);toast("HTML 코드를 복사했어요. 게시판의 HTML 편집 창에 붙여 넣으세요")}
+  catch(e){const ta=document.createElement("textarea");ta.value=code;ta.style.cssText="position:fixed;left:-9999px";document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand("copy")}catch(_){}ta.remove();toast(ok?"HTML 코드를 복사했어요":"복사가 막혔어요")}};
+
+</script>
+<script>/*HGMSG*/addEventListener("message",function(e){if(e.origin!=="https://indischool.com"||!e.data||e.data.hgReq!=="pack")return;try{e.source.postMessage({hgPack:pack(nodesFor("all")).innerHTML,title:document.title},e.origin)}catch(_){}})</script><script src="/arcade/intro/side.js?v=1"></script>
+</body></html>
