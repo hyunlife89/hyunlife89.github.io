@@ -126,37 +126,43 @@
   },
   {
    "id": "market",
-   "title": "섬 장터",
-   "legacy": [],
+   "title": "초등섬 장터",
+   "legacy": [
+    "섬 장터"
+   ],
    "aliases": [
+    "섬 장터",
     "오일장",
-    "장터"
+    "장터",
+    "시장",
+    "계산"
    ],
    "brand": "island",
    "route": "/market/",
-   "thumb": null,
-   "desc": "",
+   "thumb": "thumbs/market.jpg?v=1796250000",
+   "desc": "반 전체가 섬 광장에서 장사하며 친구와 같은 문제를 함께 풀어요! 판매자·손님 둘 다 맞혀야 거래 성공 · 교과서 단원 곱셈·나눗셈·분수·소수·비율 · 번 별조각은 내 초등섬으로",
    "grades": [
     3,
     4,
     5,
     6
    ],
-   "gradeText": "3~6 (학년별 계산)",
+   "gradeText": "3~6",
    "subjects": [
     "수학"
    ],
-   "subjectText": "수학 (사칙연산)",
-   "duration": "15-30",
-   "durationText": "15~30분",
+   "subjectText": "수학 (곱셈·나눗셈·분수·소수·비율)",
+   "duration": "one",
+   "durationText": "한 차시",
    "participation": [
-    "학급 전체"
+    "학급 전체",
+    "협동"
    ],
-   "participationText": "학급 전체 · 학생 간 거래",
-   "goal": "개념 체험 · 복습",
+   "participationText": "학급 전체 · 짝 협동 거래",
+   "goal": "복습 · 협동 문제 해결",
    "launch": "방 만들기",
    "customQuestions": false,
-   "status": "development",
+   "status": "public",
    "sort": 40
   },
   {
