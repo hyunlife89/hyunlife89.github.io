@@ -446,7 +446,7 @@ const OLD={"상인전":"초등상인","엑스탱크 스쿨":"우당탕 탱크 �
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const favs=()=>[...new Set((LS.get("arcade-fav",[])||[]).map(t=>OLD[t]||t))];
 const recents=()=>[...new Set((LS.get("arcade-recent",[])||[]).map(t=>OLD[t]||t))];
-let G=[],OPENED={},ORDER=[],ADMIN="",PEOPLE=0,SOON=new Set(),RANK={},RANK_T=0;
+let G=[],OPENED={},ORDER=[],ADMIN="",PEOPLE=0,NOWP=0,SOON=new Set(),RANK={},RANK_T=0;
 let teach=false;try{teach=sessionStorage.getItem("arcade-teach")==="1"}catch(e){}
 const st={grade:0,subj:"",dur:"",part:"",brand:"",q:"",limit:24};
 try{const g=+localStorage.getItem("arcade-grade");if(g>=3&&g<=6)st.grade=g}catch(e){}
@@ -515,7 +515,7 @@ function card(x){
 function renderList(){
   const L=G.filter(pass);
   const active=st.grade||st.subj||st.dur||st.part||st.brand||st.q;
-  L.sort((a,b)=>(isLocked(a)-isLocked(b))||(score(b)-score(a))||(ordIx(a)-ordIx(b)));
+  const fr=x=>ageDays(x)<=7?1:0;/*NEWFIRST1203 공개 7일 안의 새 게임을 전체 목록 맨 앞에*/L.sort((a,b)=>(isLocked(a)-isLocked(b))||(fr(b)-fr(a))||(fr(a)&&fr(b)?ageDays(a)-ageDays(b):0)||(score(b)-score(a))||(ordIx(a)-ordIx(b)));
   $("listT").textContent=st.brand?BRAND[st.brand][0]+" 게임":active?"찾은 게임":"전체 게임";
   $("listN").textContent=L.length+"개";
   const parts=[];if(st.grade)parts.push(st.grade+"학년");if(st.subj)parts.push(st.subj);if(st.dur)parts.push(DUR.find(d=>d[0]===st.dur)[1]);if(st.part)parts.push(st.part);if(st.brand)parts.push(BRAND[st.brand][0]);if(st.q)parts.push("“"+st.q+"”");
@@ -554,13 +554,13 @@ function renderRank(){
   $("rank").innerHTML=L.map((x,i)=>{const r=rk(x);return `<a class="rk" href="${esc(link(x.route))}" data-open="${esc(x.title)}"><span class="n">${i+1}</span><img src="${esc(x.thumb||"")}" alt="" loading="lazy"><span class="t"><b>${esc(x.title)}</b><small>${r.now?`<span class="live">지금 ${r.now}곳</span> · `:""}7일 ${r.p.toLocaleString()}곳</small></span></a>`}).join("");
   if(RANK_T){const d=new Date(RANK_T*1000);$("rankAt").textContent=`${d.getHours()}:${String(d.getMinutes()).padStart(2,"0")} 기준`}
 }
-function loadRank(){fetch("/arcade/api/rank",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.ok)return;RANK=j.games||{};RANK_T=j.t||0;PEOPLE=+j.people||0;renderStat();renderRank();renderList()}).catch(()=>{})}
+function loadRank(){fetch("/arcade/api/rank",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.ok)return;RANK=j.games||{};RANK_T=j.t||0;PEOPLE=+j.people||0;NOWP=+j.nowp||0;renderStat();renderRank();renderList()}).catch(()=>{})}
 
 /* 지금까지 함께한 학생 수 (서버 /arcade/api/rank 의 people, 천 단위로 내림) */
 const fmtP=n=>{n=Math.floor(n||0);if(n>=10000){const m=Math.floor(n/10000),c=Math.floor(n%10000/1000);return m+"만"+(c?" "+c+"천":"")}if(n>=1000)return (Math.floor(n/100)*100).toLocaleString();return (Math.floor(n/10)*10).toLocaleString()};
 function renderStat(){const tot=Object.values(RANK).reduce((a,r)=>a+(+r.now||0),0),sum=PEOPLE>=100;
   $("stat").hidden=!tot&&!sum;$("statSum").innerHTML=sum?`지금까지 약 <b>${fmtP(PEOPLE)}명</b>이 함께했어요`:"";
-  $("statNow").innerHTML=tot?`<i></i>지금 전국 ${tot.toLocaleString()}곳에서 하는 중`:""}
+  const np=Math.max(NOWP,tot);$("statNow").innerHTML=tot?`<i></i>지금 약 ${np.toLocaleString()}명이 함께하는 중`:""}
 
 /* ── 운영자 자물쇠 1: 공개 예정 관리 (지금 홈과 같은 서버·비밀번호) ── */
 const API="/arcade/api/";
