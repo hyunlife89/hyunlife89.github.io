@@ -488,7 +488,7 @@ function renderNew(){
   $("newSec").hidden=!L.length;if(!L.length)return;
   $("news").innerHTML=L.map(x=>`<a class="nw" href="${esc(link(x.route))}" data-open="${esc(x.title)}"><span class="nwl">${x.thumb?`<img src="${esc(x.thumb)}" alt="" loading="lazy">`:'<span class="ph2"></span>'}<button class="ib manb nwm" type="button" data-info="${esc(x.id)}" data-tab="man" aria-label="${esc(x.title)} 설명서"><span aria-hidden="true">📘</span>설명서</button></span><span class="t"><span class="tg">NEW · ${esc(md(OPENED[x.title]))} 공개</span><b>${esc(x.title)}</b><span class="d">${esc(x.desc)}</span><span class="m">${esc(x.gradeText)}학년 · ${esc(x.subjects[0]||"")} · ${esc(x.participationText)}</span></span></a>`).join("");
 }
-const score=x=>{const r=rk(x);return r?r.p*1e6+(r.h||0):0};
+const score=x=>{const r=rk(x);return r?(r.pp||r.p)*1e6+(r.h||0):0};
 
 function chips(name,list,cur,label){
   return `<div class="fr" role="group" aria-label="${esc(name)}"><b>${esc(name)}</b>${list.map(v=>{const val=Array.isArray(v)?v[0]:v,lb=label?label(v):(Array.isArray(v)?v[1]:(v||"전체"));return `<button class="ch" type="button" data-f="${esc(name)}" data-v="${esc(val)}" aria-pressed="${String(val)===String(cur)}">${esc(lb)}</button>`}).join("")}</div>`;
@@ -508,7 +508,7 @@ function card(x){
   const badges=`<span class="${br[1]}">${esc(br[0])}</span>${isNew(x)&&!isLocked(x)?'<span class="new">NEW</span>':""}${x.customQuestions?'<span class="hc">우리 반 문제</span>':""}${L?`<span class="soon">🔒 ${isDev(x)?"개발 중":"공개 예정"}</span>`:(x.status!=="public"||SOON.has(x.title))?'<span class="soon">🔒 선생님만</span>':""}`;
   const meta=`${esc(x.gradeText)}학년 <span>·</span> ${esc(x.subjects.filter(s=>s!=="놀이·도구")[0]||x.subjects[0]||"")} <span>·</span> ${esc(x.durationText.replace(/\s*\(.*\)/,""))}`;
   const act=L?`<span class="go" aria-disabled="true">${isDev(x)?"개발 중":"공개 예정"}</span>`:`<a class="go" href="${esc(link(x.route))}" data-open="${esc(x.title)}">${esc(LAUNCH(x))}</a>`;
-  return `<article class="cd${L?" locked":""}"><div class="th">${img}<div class="bd">${badges}</div><button class="fav" type="button" data-fav="${esc(x.title)}" aria-pressed="${fav}" aria-label="${esc(x.title)} 즐겨찾기">${fav?"★":"☆"}</button>${!L&&r&&r.now?`<span class="lv">● 지금 ${r.now}곳</span>`:""}</div>
+  return `<article class="cd${L?" locked":""}"><div class="th">${img}<div class="bd">${badges}</div><button class="fav" type="button" data-fav="${esc(x.title)}" aria-pressed="${fav}" aria-label="${esc(x.title)} 즐겨찾기">${fav?"★":"☆"}</button>${!L&&r&&r.now?`<span class="lv">● 지금 ${(r.np||r.now).toLocaleString()}명</span>`:""}</div>
     <div class="cb"><h3>${esc(x.title)}</h3>${L?"":rvLine(x)}<p class="d">${esc(x.desc)}</p><div class="mt">${meta}</div><div class="mt"><span>${esc(x.participationText)}</span></div>
     <div class="ca">${act}${L?"":`<button class="ib qrb" type="button" data-qr="${esc(x.id)}" title="학생 QR" aria-label="${esc(x.title)} 학생 QR"><span aria-hidden="true">📱</span>QR</button>`}<button class="ib manb" type="button" data-info="${esc(x.id)}" data-tab="man" title="설명서 · 후기 · Q&A" aria-label="${esc(x.title)} 설명서와 후기"><span aria-hidden="true">📘</span>설명서</button></div></div></article>`;
 }
@@ -551,7 +551,7 @@ function renderQuick(){
 function renderRank(){
   const L=G.filter(x=>!isLocked(x)&&rk(x)&&rk(x).p>0).sort((a,b)=>score(b)-score(a)).slice(0,5);
   $("rankSec").hidden=!L.length;if(!L.length)return;
-  $("rank").innerHTML=L.map((x,i)=>{const r=rk(x);return `<a class="rk" href="${esc(link(x.route))}" data-open="${esc(x.title)}"><span class="n">${i+1}</span><img src="${esc(x.thumb||"")}" alt="" loading="lazy"><span class="t"><b>${esc(x.title)}</b><small>${r.now?`<span class="live">지금 ${r.now}곳</span> · `:""}7일 ${r.p.toLocaleString()}곳</small></span></a>`}).join("");
+  $("rank").innerHTML=L.map((x,i)=>{const r=rk(x);return `<a class="rk" href="${esc(link(x.route))}" data-open="${esc(x.title)}"><span class="n">${i+1}</span><img src="${esc(x.thumb||"")}" alt="" loading="lazy"><span class="t"><b>${esc(x.title)}</b><small>${r.now?`<span class="live">지금 ${(r.np||r.now).toLocaleString()}명</span> · `:""}7일 ${(r.pp||r.p).toLocaleString()}명</small></span></a>`}).join("");
   if(RANK_T){const d=new Date(RANK_T*1000);$("rankAt").textContent=`${d.getHours()}:${String(d.getMinutes()).padStart(2,"0")} 기준`}
 }
 function loadRank(){fetch("/arcade/api/rank",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.ok)return;RANK=j.games||{};RANK_T=j.t||0;PEOPLE=+j.people||0;NOWP=+j.nowp||0;renderStat();renderRank();renderList()}).catch(()=>{})}
